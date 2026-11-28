@@ -63,3 +63,4 @@ For defects across all Petz 5 systems, see the [original-game bug index](Petz-Or
 | [Pet pictures and photos had a black background](Petz-Interface-Bugs-Port-Pet-Pictures-Had-A-Black-Background) | XFillRect read a palette copy that stayed zero. |
 | [Report a Bug... showed no introduction](Petz-Interface-Bugs-Port-Report-A-Bug-Showed-No-Introduction) | The statement that adds it sat inside a comment. |
 | [Portraits were drawn without the native full depth sort](Petz-Interface-Bugs-Port-Portraits-Drawn-Without-The-Full-Depth-Sort) | The renderer read +78e8 as zero during portrait capture. |
+| [Growing up part of a litter stopped the game at the Growing Up message](Petz-Interface-Bugs-Port-Growing-Up-Part-Of-A-Litter-Stopped-The-Game) | Grow up grew one dependent at a time, and a litter restored with its first kitten still young left the dialog's first portrait at index -1. |
