@@ -50,6 +50,7 @@ Commands in these guides run from the root of the repository.
 - [Cursor goals and reactions](Petz-Pets-Cursor-Goals)
 - [Goals and goal selection](Petz-Pets-Goals)
 - [Learning, preferences and willingness](Petz-Pets-Learning-And-Preferences)
+- [Luring a mouse](Petz-Pets-Lure-Mouse)
 - [More pets out](Petz-Pets-More-Pets-Out)
 - [Neglect, running away and growing up](Petz-Pets-Neglect-And-Growing-Up)
 - [Pets with each other](Petz-Pets-Peers)
