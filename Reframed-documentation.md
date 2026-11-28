@@ -1,5 +1,3 @@
-# Reframed documentation
-
 These guides cover playing, hosting, and developing Reframed. The game notes cover how the original games work, which behaviors the ports reproduce, and where they differ. For downloads and the official game site, see the [project README](https://github.com/PetzReframed/Reframed/blob/main/README.md).
 
 ## Start here
