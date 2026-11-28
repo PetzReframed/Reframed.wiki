@@ -6,6 +6,7 @@ Each playscene has its own props, hosts and activities. These pages describe how
 
 | Page | Contents |
 | --- | --- |
+| [Extended rooms](Petz-World-Extended-Rooms) | Artwork, coordinates and collision rules for widescreen rooms. |
 | [Arabia](Petz-World-Arabia) | The Arabia room: its objects, host and the rules the port reproduces. |
 | [The Back Yard and AsianTemple](Petz-World-Back-Yard-And-Asian-Temple) | The Back Yard and AsianTemple rooms: their objects, day and night, weather and the behaviours the port reproduces. |
 | [The Beach and South Seas](Petz-World-Beach-And-South-Seas) | The Beach and South Seas rooms: waves and what they deliver, the ship, temporary theme items and the hosts' gifts. |

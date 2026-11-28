@@ -124,7 +124,7 @@ Mouse's Lair list and its +e4/+e8 for the Adoption Center
 (`native-download-area-sound.js`) and +f8 for every room without a body of
 its own (`native-plan-go-to-sprite.js`). The pass covers the dispatchers
 that name Areas by the port's table predicates; what it left is in
-[reported bugs](Project-Reported-Bugs#area-questions-found-by-reading-not-played).
+[reported bugs](https://github.com/PetzReframed/Reframed/issues/24).
 Checks: [rooms: the lure-mouse goal and the Flowers toy](Petz-Testing-Rooms-General#rooms-the-lure-mouse-goal-and-the-flowers-toy).
 
 ## Footprints in the native world
