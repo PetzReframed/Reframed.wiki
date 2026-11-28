@@ -560,6 +560,9 @@ alone. A deployment hides or disables it with `menu.help.report_a_bug` (or
 `command.61312`); how reports are collected, named and limited is in
 [deployment settings](Setup-Deployment-Settings#bug-reports), and the checks
 in [testing](Testing-Crash-And-Bug-Reports#bug-reports-help--report-a-bug).
+The dialog is both games' (`web/shared/browser-bug-report-dialog.js`): Oddballz has
+the same row, with an introduction and a report of its own
+([Oddballz: reports and Online Options](Oddballz-Page-And-Storage#reports-and-online-options)).
 
 ### Licence...
 

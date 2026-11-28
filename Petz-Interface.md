@@ -60,6 +60,7 @@ For defects across all Petz 5 systems, see the [original-game bug index](Petz-Or
 | [Resizing the Case with the Petz Photo dialog open stopped the game](Petz-Interface-Bugs-Port-Resizing-The-Case-With-The-Photo-Dialog-Open-Stopped-The-Game) | The Case's message to the dialog used a name no host provides. |
 | [The Case search button and field stayed over the Adoption Center](Petz-Interface-Bugs-Port-Case-Search-Controls-Stayed-Over-The-Adoption-Center) | The search controls were not closed with the Case. |
 | [The Case search button trailed the dragged Case](Petz-Interface-Bugs-Port-Case-Search-Button-Trailed-The-Dragged-Case) | The search button was not placed with the Case's frame. |
+| [The port's Case buttons were drawn over toys and pets in front of the Case](Petz-Interface-Bugs-Port-Case-Buttons-Drawn-Over-Toys-And-Pets) | The magnifier and the gear were page elements over the whole game picture. |
 | [Pet pictures and photos had a black background](Petz-Interface-Bugs-Port-Pet-Pictures-Had-A-Black-Background) | XFillRect read a palette copy that stayed zero. |
 | [Report a Bug... showed no introduction](Petz-Interface-Bugs-Port-Report-A-Bug-Showed-No-Introduction) | The statement that adds it sat inside a comment. |
 | [Portraits were drawn without the native full depth sort](Petz-Interface-Bugs-Port-Portraits-Drawn-Without-The-Full-Depth-Sort) | The renderer read +78e8 as zero during portrait capture. |
