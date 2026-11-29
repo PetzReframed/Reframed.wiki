@@ -71,6 +71,9 @@ this same backup in one press and downloads it at once
 ([download and save icons](Petz-Interface-Menus#download-and-save-icons)).
 Oddballz's menu bar has the same icon, which makes its own File > Back Up... backup, and no save icon
 ([the Oddballz menu bar](Oddballz-Page-And-Storage#the-chooser-and-the-oddballz-page)).
+The prepared Babyz pages, which have no menu yet, make a backup of their own in the same container with Back Up
+and Restore buttons in their text, and each game refuses the others' backups
+([Babyz browser storage, Back Up and Restore](Babyz-Storage)).
 
 **The game a download is made for.** Under its description the Backup window has a
 drop-down, **Make files for:**, kept in each browser: *Reframed*, *Petz 5* or
