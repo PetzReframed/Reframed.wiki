@@ -7,6 +7,7 @@ These pages describe how pets choose what to do, respond to the player and each 
 | Page | Contents |
 | --- | --- |
 | [Adoption](Petz-Pets-Adoption) | The Adoption Center and the adoption workflow: preview pets, slot messages, clothed breeds, the breed list, name suggestions, the starter toy and the Happy Pet Certificate. |
+| [Affinity Goals](Petz-Pets-Affinity) | A port addition in Behavior Options: a goal for two buddies of each kind (dogs play chase, cats groom, pigs root, bunnies nap), and the rules for same-sex pairs, pairs of two kinds, courtship in a family, relationships that change and courtship that lasts. The page also describes the original relationship system they change. |
 | [Native behavior-trait values](Petz-Pets-Behavior-Traits) | Trait tables, needs-related reads, modifiers, associations, relationships and saved behaviour data. |
 | [Breeding, birth and litters](Petz-Pets-Breeding-And-Litters) | Mating, pregnancy, birth and the family: sleep and nesting, the child copy, how offspring appearance and traits are mixed, the Hart, the birth announcement and the Nursery. |
 | [Carrying, calling and hand-feeding](Petz-Pets-Carrying-Calling-Feeding) | What the original program does when the player picks a pet up, calls it or feeds it from the hand, and how the port routes those inputs. |

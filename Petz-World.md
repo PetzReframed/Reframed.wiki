@@ -16,8 +16,10 @@ Each playscene has its own props, hosts and activities. These pages describe how
 | [The Kitchen and the Family Room](Petz-World-Kitchen) | The Kitchen's cabinets and saved contents, containers and their child slots, and Family Room details. |
 | [Mini-games](Petz-World-Mini-Games) | The rooms' mini-games (Scarab Crunch, Mr Knight, the Haunted Box, Mr Bonez and the obstacle course), their prizes and what happens with several pets out. |
 | [The Mouse](Petz-World-Mouse) | The Mouse that lives in the mousehole: its update, states, targets, contact with pets and what the original code asks of it when a pet holds or throws it. |
+| [The Playpen](Petz-World-Playpen) | Petz 4's empty room, brought back: its Go To row, its wallpapers, the Playpen Wallpaper group of General Options, the classic scroll bar and a stage the size of the page. |
 | [The playscene Editor and custom playscenes](Petz-World-Playscene-Editor) | The original Editor as the port runs it: describing and saving a playscene, opening and leaving it, its objects, bitmaps and sounds, and playing in a custom playscene. |
 | [Room contents and spawn inventory](Petz-World-Room-Contents) | What the original room code constructs in each room and what the port has checked. |
+| [Restored rooms](Petz-World-Restored-Rooms) | The earlier game's rooms against Petz 5's, routine by routine: what is identical, what changed, the room data and prop art, and the profile each room needs; the earlier closets, Go To menu and transition scenes. |
 | [Rooms in general](Petz-World-Rooms) | What every room answers to the engine, footprints, and small room-wide matters that do not belong to one room. |
 | [The Salon and the clothes closet](Petz-World-Salon-And-Clothes-Closet) | The Salon room, its tools and shower, and the clothes closet: its list, wheel, search and how garments are put on a pet. |
 | [Scene travel (Go To)](Petz-World-Scene-Travel) | How the game leaves one room and enters another: the Go To command, the teardown and construction order and the port's handling of room modules. |

@@ -33,6 +33,7 @@ Find the tests for a Petz 5 feature, what they exercised and where their coverag
 | [Circus and Wild West checks](Petz-Testing-Rooms-Circus-And-Wild-West) | The Circus and Wild West rooms: components, staged acceptance, host gifts, the pump, the Desert Tortoise and the Prairie Dog. |
 | [Room checks in general](Petz-Testing-Rooms-General) | Scene travel, the More Scenes picker, scene props, room inventory and persistence, and the world boundary. |
 | [Kitchen and Family Room checks](Petz-Testing-Rooms-Kitchen-And-Family-Room) | Kitchen cabinets and interactions, and Family Room behaviour. |
+| [Playpen checks](Petz-Testing-Rooms-Playpen) | The Playpen from Petz 4: its Go To row, its wallpaper, the Playpen Wallpaper group of General Options and its size, which follows the page. |
 | [Snow Scene checks](Petz-Testing-Rooms-Snow-Scene) | The Coal Bag, the Sled, backdrop decorations, inventory and the pets' snow behaviours. |
 | [Salon and clothing checks](Petz-Testing-Salon-And-Clothing) | The Salon's tools, installation upgrades, weather, dressing and every closet garment. |
 | [Soaks and long sessions](Petz-Testing-Soaks-And-Long-Sessions) | Long unattended runs: the scene soak, the long-play soak, the toy soak, and memory over long sessions. |
