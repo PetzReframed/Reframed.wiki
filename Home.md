@@ -108,6 +108,7 @@ Commands in these guides run from the root of the repository.
 - [Options windows](Petz-Interface-Options-Windows)
 - [The pet editor (Tools > Editor)](Petz-Interface-Pet-Editor)
 - [Petz Photo, postcards and pictures](Petz-Interface-Petz-Photo)
+- [The pet picture renderer](Petz-Interface-Pet-Picture-Renderer)
 - [Rehoming and sharing between players](Petz-Interface-Rehoming-And-Sharing)
 - [The Tools menu and the Breed window](Petz-Interface-Tools-Menu)
 - [Touch input and phone layout](Petz-Interface-Touch-And-Phone)

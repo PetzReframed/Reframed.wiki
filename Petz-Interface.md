@@ -14,6 +14,7 @@ These pages describe the controls players use to manage pets, take pictures and 
 | [Options windows](Petz-Interface-Options-Windows) | General Options, Screen Saver Options, Behavior Options, Keybind Options, the keyboard and Options > Cleanup. |
 | [The pet editor (Tools > Editor)](Petz-Interface-Pet-Editor) | The editor that opens one of the player's pets or a template pet over the whole window while the game is saved and paused: the chooser, the swap and the way back, where the pet's bytes come from, and the editor's tools and limits. |
 | [Petz Photo, postcards and pictures](Petz-Interface-Petz-Photo) | The Case camera and the Petz Photo dialog, postcards, and how pet pictures are rendered and stored. |
+| [The pet picture renderer](Petz-Interface-Pet-Picture-Renderer) | The still and animations the rehoming bot posts of a waiting pet, drawn by the editor's preview outside the game: the pose, the choice of animations, the limits, the folder the bot reads, the service and what the pictures leave out. |
 | [Rehoming and sharing between players](Petz-Interface-Rehoming-And-Sharing) | Rehoming a pet to another player, the suitcase of toys that travels with it, and sending a Vase of flowers to another room. |
 | [The Tools menu and the Breed window](Petz-Interface-Tools-Menu) | The port's Tools menu and its Breed window, which makes kids of two pets at once through the game's own breeding routines. |
 | [Touch input and phone layout](Petz-Interface-Touch-And-Phone) | How touch input is turned into the game's mouse input, and the layout used on a phone. |
@@ -66,3 +67,5 @@ For defects across all Petz 5 systems, see the [original-game bug index](Petz-Or
 | [Report a Bug... showed no introduction](Petz-Interface-Bugs-Port-Report-A-Bug-Showed-No-Introduction) | The statement that adds it sat inside a comment. |
 | [Portraits were drawn without the native full depth sort](Petz-Interface-Bugs-Port-Portraits-Drawn-Without-The-Full-Depth-Sort) | The renderer read +78e8 as zero during portrait capture. |
 | [Growing up part of a litter stopped the game at the Growing Up message](Petz-Interface-Bugs-Port-Growing-Up-Part-Of-A-Litter-Stopped-The-Game) | Grow up grew one dependent at a time, and a litter restored with its first kitten still young left the dialog's first portrait at index -1. |
+| [The editor could not show a bunny](Petz-Interface-Bugs-Port-The-Editor-Could-Not-Show-A-Bunny) | The preview required a master definition, which the Bunny's packet does not hold. |
+| [The editor drew a white bunny's specks brown](Petz-Interface-Bugs-Port-The-Editor-Drew-A-White-Bunnys-Specks-Brown) | The preview took a coat's pixel indices as they are, not through the texture's own colour table. |
