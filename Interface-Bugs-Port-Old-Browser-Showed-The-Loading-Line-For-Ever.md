@@ -2,8 +2,8 @@
 
 [Documentation](Home) | [Shared interface](Interface) | [Bugs](Interface#bugs)
 
-A browser too old to read the game's scripts at all showed "Loading Petz 5 Reframed…" for ever, with no word that the game could not start. This page gives the failure; what such a browser now shows is described in [The page around the game](Interface-Page-And-Windows#the-page-around-the-game).
+A browser too old to read the game's scripts at all showed "Loading Petz Reframed…" for ever, with no word that the game could not start. This page gives the failure; what such a browser now shows is described in [The page around the game](Interface-Page-And-Windows#the-page-around-the-game).
 
 A browser too old to read the game's scripts at all (before Safari and iOS
 16.4) used to show "Loading
-Petz 5 Reframed…" for ever.
+Petz Reframed…" for ever.

@@ -1089,5 +1089,6 @@ its balls and lines and sends `ClothesAddBallzChanged`, as `TakeOff` does.
 - [Green outlines on toys in Desktop mode](Petz-Engine-Bugs-Port-Green-Outlines-On-Desktop-Toys)
 - [Sprite compression reads beyond the last source pixel](Petz-Engine-Bugs-Original-Sprite-Compression-Reads-Past-The-Last-Pixel) (original game): The sprite encoder reads one DWORD past an exactly sized bitmap.
 - [Bitmap fills use pixel width as bit depth](Petz-Engine-Bugs-Original-Bitmap-Fills-Use-Width-As-Bit-Depth) (original game): The surface fill derives the bit depth from the rectangle's width.
+- [Circle drawing loses row padding on some surface widths](Petz-Engine-Bugs-Original-Circle-Drawing-Loses-Row-Padding)
 - [Scaled bitmap rows disagree with their allocated stride](Petz-Engine-Bugs-Original-Scaled-Bitmap-Rows-Use-A-Wrong-Stride) (original game): The scaler and the allocator disagree on the row stride of a scaled bitmap.
 - [The palette used the browser's CSS system colors](Petz-Engine-Bugs-Port-Palette-Used-The-Browsers-Css-System-Colors) (port): Chromium's CSS system colors made ten palette entries wrong.

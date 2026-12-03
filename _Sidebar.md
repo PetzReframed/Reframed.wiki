@@ -2,7 +2,7 @@
 
 **Petz 5**
 
-- [Petz 5](Petz)
+- [Petz Reframed](Petz)
   - [Engine](Petz-Engine)
   - [Pets](Petz-Pets)
   - [World](Petz-World)

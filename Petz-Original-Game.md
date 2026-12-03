@@ -31,6 +31,7 @@ with its own source evidence and regression limits.
 | [Empty SurfaceMap construction leaks its temporary buffers](Petz-Engine-Bugs-Original-Empty-Surfacemap-Leaks-Its-Temporary-Buffers) | A SurfaceMap built without inputs loses its temporary buffers. |
 | [Sprite compression reads beyond the last source pixel](Petz-Engine-Bugs-Original-Sprite-Compression-Reads-Past-The-Last-Pixel) | The sprite encoder reads one DWORD past an exactly sized bitmap. |
 | [Bitmap fills use pixel width as bit depth](Petz-Engine-Bugs-Original-Bitmap-Fills-Use-Width-As-Bit-Depth) | The surface fill derives the bit depth from the rectangle's width. |
+| [Circle drawing loses row padding on some surface widths](Petz-Engine-Bugs-Original-Circle-Drawing-Loses-Row-Padding) | Circle drawing drops row padding when converting a byte stride to whole pixels. |
 | [Scaled bitmap rows disagree with their allocated stride](Petz-Engine-Bugs-Original-Scaled-Bitmap-Rows-Use-A-Wrong-Stride) | The scaler and the allocator disagree on the row stride of a scaled bitmap. |
 | [XMemory line reading peeks past an unterminated final line](Petz-Engine-Bugs-Original-Xmemory-Line-Reading-Peeks-Past-The-End) | Reading an unterminated last line looks one byte past the allocation. |
 | [Close confirmation can decrement the modal counter twice](Petz-Engine-Bugs-Original-Close-Confirmation-Decrements-The-Modal-Counter-Twice) | A confirmed close of another window can leave the modal counter at -1 and input blocked. |

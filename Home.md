@@ -5,7 +5,7 @@ These guides cover playing, hosting, and developing Reframed. The game notes cov
 ## Start here
 
 - To run the games on your computer, start with [local setup](Setup-Assets-And-Running). For a public server, use the [Docker guide](Setup-Docker).
-- For questions about an animal, toy, or room, browse the [Petz 5](Petz) or [Oddballz](Oddballz) notes.
+- For questions about an animal, toy, or room, browse the [Petz Reframed](Petz) or [Oddballz](Oddballz) notes.
 - For saves, pictures, and other features the games share, see the [interface guides](Interface).
 - If you're investigating an original Petz behavior, check the [known quirks](Petz-Original-Game-Quirks) and [original-game bugs](Petz-Original-Game#bugs-of-the-original-game).
 - Contributors can start with the [architecture overview](Project-Architecture), [testing guide](Testing), and [roadmap](https://github.com/orgs/PetzReframed/projects/1).
@@ -14,7 +14,7 @@ Commands in these guides run from the root of the repository.
 
 ## All pages
 
-### Petz 5
+### Petz Reframed
 
 #### [Engine](Petz-Engine)
 

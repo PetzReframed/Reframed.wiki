@@ -1,8 +1,8 @@
-# Petz 5
+# Petz Reframed
 
 [Documentation](Home)
 
-Browse the Petz 5 engine, gameplay, file formats and browser interface below. The [documentation index](Home) also covers systems shared with Oddballz.
+Browse the Petz Reframed engine, gameplay, file formats and browser interface below. The [documentation index](Home) also covers systems shared with Oddballz.
 
 | Folder | Contents |
 | --- | --- |

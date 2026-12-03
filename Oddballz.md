@@ -53,6 +53,7 @@ For test coverage, see the [game chooser and page](Oddballz-Testing-Page-And-Cho
 | [Window reactions ignored coat strokes](Oddballz-Bugs-Port-Window-Reactions-Ignored-Coat-Strokes) | The petting receiver skipped creatures in global state 20. |
 | [A shared funnel could take a creature released on the floor](Oddballz-Bugs-Port-Shared-Funnel-Took-A-Creature-From-The-Floor) | Another unit's return could carry a distant creature into the funnel. |
 | [A swallowed Gravitron did not pull loose toys](Oddballz-Bugs-Port-Swallowed-Gravitron-Did-Not-Pull-Toys) | While the creature owned the Gravitron, the toy's field could not move loose playpen objects. |
+| [General Options kept its portrait size after the viewport shrank](Oddballz-Bugs-Port-General-Options-Kept-Portrait-Size) | The Game Speed slider could fall below the phone screen. |
 | [How To Order was missing from Help when enabled](Oddballz-Bugs-Port-How-To-Order-Missing-From-Help) | A second deployment policy hid the retail ordering command after the game enabled it. |
 | [Spitting out a Gravitron could move the player’s toy](Oddballz-Bugs-Port-Spitting-Out-Gravitron-Moved-The-Player-Toy) | The spit cue could move another Gravitron and leave the swallowed toy hidden. |
 | [Swallowed Gravitron play blocked coat strokes](Oddballz-Bugs-Port-Swallowed-Gravitron-Blocked-Coat-Strokes) | The creature ignored a free hand touching exposed coat during swallowed Gravitron play. |
