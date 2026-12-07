@@ -11,6 +11,11 @@ the Family Room, Adoption Center, Editor and Nursery. Go To lists it as a home
 scene and travels there and back with real input in both runtimes, with the
 Family Room's pets coming along.
 
+[Scene > Disable Leaking Faucet](Petz-Interface-Scene-Menu#disable-leaking-faucet)
+disables idle drip animation and sound in both room sets when checked. It starts
+unchecked, allowing leaks, and keeps the player's choice between visits. Manually
+opening the taps still runs the water.
+
 **Bundle and catalog.** The bundle carries `Area/Kitchen.env` in its files
 and its data resources in packet `kitchen` (`native_kitchen_resource_packet`,
 63 resources, no executable bytes). The startup catalog scan loads it through
@@ -317,6 +322,7 @@ The Family Room's goal `familyRoom_watchFire` (class `0x4e92`, table RVA `6d04`)
 - [An item in a Kitchen cabinet is drawn over the open door](Petz-World-Bugs-Original-Cabinet-Item-Drawn-Over-The-Open-Door) (original game): An item stored beside a cabinet's open door is drawn over the door's edge.
 - [Kitchen windows leak their auxiliary handle filmstrips](Petz-World-Bugs-Original-Kitchen-Windows-Leak-Handle-Filmstrips) (original game): Kitchen windows and tap handles leak two handle filmstrips at every visit.
 - [Kitchen cabinet and window sounds used wrong output records](Petz-World-Bugs-Port-Kitchen-Sound-Calls-Used-Wrong-Records) (port): Two Kitchen sound calls got output records of the wrong place or size.
+- [Detached pixels beside the restored Kitchen's open tap handles](Petz-World-Bugs-Port-Restored-Kitchen-Tap-Handle-Specks) (port): The open-window handle variants included isolated gold pixels.
 - [A toy entering a container inside another container stopped the game](Petz-World-Bugs-Port-Toy-In-A-Nested-Container-Stopped-The-Game) (port): The parent FixRects call was routed only for a few classes.
 - [Leaving the room while the Bird Feeder hangs stopped the game](Petz-World-Bugs-Port-Leaving-The-Room-While-The-Feeder-Hangs-Stopped-The-Game) (port): Area exit did not answer the slots it asks of the feeder's birds.
 - [Snow decorations lost their metadata on a refresh](Petz-World-Bugs-Port-Snow-Decorations-Lost-Their-Metadata) (port): Decoration metadata was not kept across a refresh.

@@ -11,6 +11,7 @@ These pages describe how pets choose what to do, respond to the player and each 
 | [Native behavior-trait values](Petz-Pets-Behavior-Traits) | Trait tables, needs-related reads, modifiers, associations, relationships and saved behaviour data. |
 | [Breeding, birth and litters](Petz-Pets-Breeding-And-Litters) | Mating, pregnancy, birth and the family: sleep and nesting, the child copy, how offspring appearance and traits are mixed, the Hart, the birth announcement and the Nursery. |
 | [Carrying, calling and hand-feeding](Petz-Pets-Carrying-Calling-Feeding) | What the original program does when the player picks a pet up, calls it or feeds it from the hand, and how the port routes those inputs. |
+| [Cats eat fish from bowls](Petz-Pets-Cats-Eat-Fish) | An optional rule for hungry, very lively cats, the contained fish's return and the stored setting. |
 | [Cats eat mice](Petz-Pets-Cats-Eat-Mice) | An optional port addition, off by default, in which a cat that catches the Mouse eats it. The page states the rule, the original routines it attaches to and its limits. |
 | [Cursor goals and reactions](Petz-Pets-Cursor-Goals) | Goals and plans that involve the player's cursor: cursor events, loneliness and affection, following, and the eye-contact plans. |
 | [Goals and goal selection](Petz-Pets-Goals) | How a pet chooses what to do: the goal-selection tables and filters, the veto of Behavior Options, the CatMoment state, and individual goals whose selection or execution needed separate work. |

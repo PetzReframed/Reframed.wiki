@@ -26,6 +26,7 @@ For test coverage, see the [game chooser and page](Oddballz-Testing-Page-And-Cho
 | Bug | Summary |
 | --- | --- |
 | [A failed sound start writes past the sound cache](Oddballz-Bugs-Original-Failed-Sound-Start-Writes-Past-The-Cache) | A failed sample start writes the retirement flag past the cache. |
+| [Added-ball groups can reuse stale poses](Oddballz-Bugs-Original-Added-Ball-Groups-Reuse-Stale-Poses) | The native pose-cache key omits group geometry. The port refreshes changed marker geometry and bounds together. |
 
 ### Port
 

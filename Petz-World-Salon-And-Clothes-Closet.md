@@ -671,6 +671,7 @@ some of these sounds. The animations were not examined.
 
 ## Bugs
 
+- [Taking a toy from the Toy Closet stopped the game](Petz-World-Bugs-Port-Toy-Closet-Pickup-Stops-Runtime) (port): The inventory dispatcher omitted the toy's grab-cursor getter.
 - [Outer Salon clothing thumbnails are visible but cannot be picked up](Petz-World-Bugs-Original-Outer-Closet-Thumbnails-Cannot-Be-Picked-Up) (original game): The outer column's garments cannot be picked up at their visible centres.
 - [The clothes closet scrolls into empty shelves](Petz-World-Bugs-Original-Clothes-Closet-Scrolls-Into-Empty-Shelves) (original game): The closet scrolls past its garments into bare shelves.
 - [A hat off the pet always wears its dog version](Petz-World-Bugs-Original-Hat-Off-The-Pet-Shows-Its-Dog-Version) (original game): A loose More garment always shows its dog version.

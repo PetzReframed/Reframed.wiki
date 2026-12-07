@@ -108,6 +108,54 @@ For defects across all Petz 5 systems, see the [original-game bug index](Petz-Or
 
 ### Port
 
+- [Hidden lair anchors fell inside widescreen rooms](Petz-World-Bugs-Port-Widescreen-Hidden-Lairs)
+- [Activity regions stayed inside the original room](Petz-World-Bugs-Port-Extended-Room-Activity-Regions-Stayed-Small)
+- [Items fell from widescreen ledges after room travel](Petz-World-Bugs-Port-Widescreen-Ledge-Items-Fell-After-Travel)
+- [The widescreen Beach's left floor began at the umbrella's foot](Petz-World-Bugs-Port-Widescreen-Beach-Left-Floor)
+- [The floor ran up the walls in the widescreen Arabia room's added sides](Petz-World-Bugs-Port-Widescreen-Arabia-Wall-Floor)
+- [The dishwasher's top was not a ledge in the widescreen restored Kitchen](Petz-World-Bugs-Port-Widescreen-Kitchen-Dishwasher-Top-No-Ledge)
+- [Ants disappeared when their entry target was picked up](Petz-World-Bugs-Port-Back-Yard-Ants-Disappear-During-Entry)
+- [Loading the Back Yard ant model stopped the game](Petz-World-Bugs-Port-Back-Yard-Ant-Loading-Task)
+- [Taking a toy from the Toy Closet stopped the game](Petz-World-Bugs-Port-Toy-Closet-Pickup-Stops-Runtime)
+- [Mixed lighting during widescreen room changes](Petz-World-Bugs-Port-Widescreen-Room-Transitions)
+- [Texture bands around widescreen room frames](Petz-World-Bugs-Port-Widescreen-Texture-Bands)
+- [Darker carpet edges outlined the old frame in the widescreen Toy Closet](Petz-World-Bugs-Port-Widescreen-Toy-Closet-Frame-Outline)
+- [A brighter last row and first lawn column outlined the old frame in the widescreen Back Yard](Petz-World-Bugs-Port-Widescreen-Back-Yard-Frame-Outline)
+- [The widescreen Back Yard's fence dropped at the old right edge](Petz-World-Bugs-Port-Widescreen-Back-Yard-Fence-Step)
+- [The widescreen Back Yard's posts and gap lines ran in steps](Petz-World-Bugs-Port-Widescreen-Back-Yard-Stepped-Fence-Lines)
+- [The far tree and the cut leaves ended in pasted shapes at the widescreen Back Yard's old right edge](Petz-World-Bugs-Port-Widescreen-Back-Yard-Right-Edge-Ends)
+- [Sky showed between trees and picket tops in the widescreen Back Yard](Petz-World-Bugs-Port-Widescreen-Back-Yard-Sky-Behind-Picket-Tops)
+- [The first picket stepped at the widescreen Back Yard's old left edge](Petz-World-Bugs-Port-Widescreen-Back-Yard-First-Picket-Step)
+- [The big tree's crown changed tone at the widescreen Back Yard's old left edge](Petz-World-Bugs-Port-Widescreen-Back-Yard-Crown-Tone)
+- [The widescreen Back Yard's right wing repeated one picket top](Petz-World-Bugs-Port-Widescreen-Back-Yard-Repeated-Picket-Top)
+- [The picket tops' outline had gaps in the widescreen Back Yard's wings](Petz-World-Bugs-Port-Widescreen-Back-Yard-Picket-Top-Outlines)
+- [A greyer last column outlined the old frame in the widescreen restored Kitchen](Petz-World-Bugs-Port-Widescreen-Kitchen-Frame-Outline)
+- [The open fridge door ended at the old left edge in the widescreen restored Kitchen](Petz-World-Bugs-Port-Widescreen-Kitchen-Fridge-Door-Cut)
+- [The open fridge kept its daytime colours at night in the widescreen restored Kitchen](Petz-World-Bugs-Port-Widescreen-Kitchen-Fridge-Daylight-At-Night)
+- [The open fridge door rose above the cabinet in the widescreen restored Kitchen](Petz-World-Bugs-Port-Widescreen-Kitchen-Fridge-Top-Profile)
+- [Small corner joins in the widescreen restored Kitchen fridge](Petz-World-Bugs-Port-Widescreen-Kitchen-Fridge-Corner-Joins)
+- [Daytime patches around the nighttime Kitchen taps](Petz-World-Bugs-Port-Widescreen-Kitchen-Moving-Fixture-Lighting)
+- [Detached pixels beside the restored Kitchen's open tap handles](Petz-World-Bugs-Port-Restored-Kitchen-Tap-Handle-Specks)
+- [A darker strip of the last column marked the old right edge in the widescreen Beach](Petz-World-Bugs-Port-Widescreen-Beach-Frame-Outline)
+- [A darker first column outlined the old frame in the widescreen restored Gypsy Circus](Petz-World-Bugs-Port-Widescreen-Circus-Frame-Outline)
+- [Seams and repeated buildings in the widescreen Circus interior](Petz-World-Bugs-Port-Widescreen-Circus-Interior-Artwork)
+- [The widescreen Gypsy Circus travel scene's sky was streaked and stepped at the old edges](Petz-World-Bugs-Port-Widescreen-Circus-Travel-Scene-Sky)
+- [A band below the old frame in the widescreen Gypsy Circus travel scene](Petz-World-Bugs-Port-Widescreen-Circus-Travel-Scene-Bottom-Band)
+- [Visible frame edges in the widescreen Gypsy Circus travel scene](Petz-World-Bugs-Port-Widescreen-Circus-Travel-Scene-Frame-Outline)
+- [A darker first column and last row outlined the old frame in the widescreen South Seas Island](Petz-World-Bugs-Port-Widescreen-South-Seas-Frame-Outline)
+- [Clipped stones and a palm seam in the widescreen South Seas Island](Petz-World-Bugs-Port-Widescreen-South-Seas-Clipped-Rocks-And-Palms)
+- [South Seas fell back to Classic when loading its wave](Petz-World-Bugs-Port-Widescreen-South-Seas-Wave-Resource-Fallback)
+- [The original's last row and outer columns outlined the old frame in the widescreen South Seas Island travel scene](Petz-World-Bugs-Port-Widescreen-South-Seas-Travel-Scene-Frame-Outline)
+- [A darker line in the sky marked the old right edge of the widescreen Snow Scene](Petz-World-Bugs-Port-Widescreen-Snow-Scene-Sky-Line)
+- [Seams and repeated terrain in the widescreen Snow room and intro](Petz-World-Bugs-Port-Widescreen-Snow-Artwork)
+- [A darker last row and first column outlined the old frame in the widescreen Arabia room](Petz-World-Bugs-Port-Widescreen-Arabia-Frame-Outline)
+- [A darker last row and first column outlined the old frame in the widescreen Arabia travel scene](Petz-World-Bugs-Port-Widescreen-Arabia-Travel-Scene-Frame-Outline)
+- [Blue speck beside the widescreen Family Room curtain](Petz-World-Bugs-Port-Widescreen-Family-Room-Curtain-Speck)
+- [Bright block beside the nighttime Family Room window latch](Petz-World-Bugs-Port-Widescreen-Family-Room-Night-Window-Glare)
+- [Beach ambience starts at the old frame](Petz-World-Bugs-Port-Beach-Ambience-Starts-At-Old-Frame)
+- [Restored Beach ambience kept daytime colours at night](Petz-World-Bugs-Port-Restored-Beach-Daytime-Fixtures-At-Night)
+- [Plan 24 had no docking route for the Wild West trough](Petz-World-Bugs-Port-Wild-West-Trough-Drinking-Dock)
+
 | Bug | Summary |
 | --- | --- |
 | [Pet missing after Case admission and Temple travel](Petz-World-Bugs-Port-Pet-Missing-After-Case-Admission-And-Temple-Travel) | Travel sent the pet back into the Case because the admission check counted a pet still waiting at the closed door. |
@@ -116,6 +164,8 @@ For defects across all Petz 5 systems, see the [original-game bug index](Petz-Or
 | [A crab's first walk stopped the game](Petz-World-Bugs-Port-Crabs-First-Walk-Stopped-The-Game) | The crab compared its Match table by object identity instead of by address. |
 | [The Beach props were missing from the drop-target routing](Petz-World-Bugs-Port-Beach-Props-Missing-From-The-Drop-Target-Routing) | The Beach clouds, plane and wave had no drop-target route. |
 | [Dropping the Treasure Chest stopped the game](Petz-World-Bugs-Port-Dropping-The-Treasure-Chest-Stopped-The-Game) | The ship's +1bc was not routed for the drop-target search. |
+| [The widescreen ship jittered while leaving South Seas](Petz-World-Bugs-Port-Widescreen-Ship-Departure-Jitter) | Widescreen placement interpolated motion already contained in the changing native frames. |
+| [Exiting a widescreen room tried to resize a destroyed window](Petz-World-Bugs-Port-Widescreen-Close-Retired-Window) | Widescreen disposal rebuilt the display after confirmed Exit had retired its window. |
 | [A narrow window stopped the game every hour in the Haunted Mansion](Petz-World-Bugs-Port-Narrow-Window-Stopped-The-Haunted-Mansion-Every-Hour) | The mansion props' +34 was not routed for AlpoSprite physics. |
 | [A press on the Haunted Mansion's clock stopped the game](Petz-World-Bugs-Port-Press-On-The-Mansion-Clock-Stopped-The-Game) | The mansion props' grab slots were not routed. |
 | [Kitchen cabinet and window sounds used wrong output records](Petz-World-Bugs-Port-Kitchen-Sound-Calls-Used-Wrong-Records) | Two Kitchen sound calls got output records of the wrong place or size. |
@@ -136,6 +186,8 @@ For defects across all Petz 5 systems, see the [original-game bug index](Petz-Or
 | [A toy put into the fridge by hand stopped the game](Petz-World-Bugs-Port-Fridge-Drop-Sound-Stopped-The-Game) | The fridge's drop sound got a stand-in for its sound handle. |
 | [A Paint Brush released over a Paint Can stopped the game](Petz-World-Bugs-Port-Paint-Brush-Over-A-Paint-Can-Stopped-The-Game) | The shared toy route lacked the +150 slot. |
 | [A Coal Bag taken back out of a cabinet stopped the game](Petz-World-Bugs-Port-Coal-Bag-Out-Of-A-Cabinet-Stopped-The-Game) | The shared toy route lacked the cabinet's FixRects. |
+| [Drawing recolored coal stopped the game](Petz-World-Bugs-Port-Colored-Coal-Drawing-Stopped-The-Game) | Private recolored filmstrips did not expose the sprite pointer array required by drawing. |
+| [Restoring colored coal stopped initialization](Petz-World-Bugs-Port-Colored-Coal-Save-Initialization) | The initialization dispatcher omitted the inherited dirty callback used after restoring a color. |
 | [A thrown Mouse stopped the game](Petz-World-Bugs-Port-A-Thrown-Mouse-Stopped-The-Game) | A falling Mouse's physics slot had no route. |
 | [A pet taking a Mouse from the hand stopped the game](Petz-World-Bugs-Port-A-Pet-Taking-A-Mouse-From-The-Hand-Stopped-The-Game) | Scene membership did not run the Mouse's Removed and Added bodies. |
 | [A Mouse asked whether it is a cat stopped the game](Petz-World-Bugs-Port-A-Mouse-Asked-Whether-It-Is-A-Cat-Stopped-The-Game) | The goal filters had no IsCat or IsDog answer for a MouseSprite. |
@@ -149,6 +201,7 @@ For defects across all Petz 5 systems, see the [original-game bug index](Petz-Or
 | [A pet's footsteps in the Editor stopped the game](Petz-World-Bugs-Port-Pet-Footsteps-In-The-Editor-Stopped-The-Game) | The Editor's footprint letters were missing. |
 | [A toy dropped while the obstacle course runs stopped the game](Petz-World-Bugs-Port-Toy-Dropped-During-The-Obstacle-Course-Stopped-The-Game) | The obstacle course did not answer the drop tests. |
 | [The Adoption Center's butterfly could stop the game](Petz-World-Bugs-Port-Adoption-Center-Butterfly-Could-Stop-The-Game) | The butterfly's cast asked for a missing host service. |
+| [Restored Adopt Now lettering was white](Petz-World-Bugs-Port-Restored-Adoption-Button-Caption-Color) | The translated caption did not retain the original yellow lettering. |
 | [The Back Yard's arriving butterfly could stop the game](Petz-World-Bugs-Port-Back-Yard-Butterfly-Arrival-Could-Stop-The-Game) | The butterfly's cast asked for a missing host service. |
 | [Cleanup with a Mouse holding a toy stopped the game](Petz-World-Bugs-Port-Cleanup-With-A-Mouse-Holding-A-Toy-Stopped-The-Game) | The removed sprite's +1c and +20 were answered only for live tables. |
 | [A Paint Brush dropped on an empty cabinet cell stopped the game](Petz-World-Bugs-Port-Paint-Brush-On-An-Empty-Cabinet-Cell-Stopped-The-Game) | The toy update dispatcher lacked the Hosts' +68. |

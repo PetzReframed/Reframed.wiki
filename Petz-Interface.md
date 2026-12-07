@@ -16,6 +16,7 @@ These pages describe the controls players use to manage pets, take pictures and 
 | [Petz Photo, postcards and pictures](Petz-Interface-Petz-Photo) | The Case camera and the Petz Photo dialog, postcards, and how pet pictures are rendered and stored. |
 | [The pet picture renderer](Petz-Interface-Pet-Picture-Renderer) | The still and animations the rehoming bot posts of a waiting pet, drawn by the editor's preview outside the game: the pose, the choice of animations, the limits, the folder the bot reads, the service and what the pictures leave out. |
 | [Rehoming and sharing between players](Petz-Interface-Rehoming-And-Sharing) | Rehoming a pet to another player, the suitcase of toys that travels with it, and sending a Vase of flowers to another room. |
+| [The Scene menu](Petz-Interface-Scene-Menu) | The port's Scene menu with the settings of the room the game is in: Mouse Holes Closed, Disable Ants and Disable Cockroaches. |
 | [The Tools menu and the Breed window](Petz-Interface-Tools-Menu) | The port's Tools menu and its Breed window, which makes kids of two pets at once through the game's own breeding routines. |
 | [Touch input and phone layout](Petz-Interface-Touch-And-Phone) | How touch input is turned into the game's mouse input, and the layout used on a phone. |
 | [File > Import From](Petz-Interface-Import-From) | The original's import of pets from earlier Petz games and the port of ImportAnyPetz. |
@@ -45,6 +46,12 @@ For defects across all Petz 5 systems, see the [original-game bug index](Petz-Or
 | [A right-click menu leaves the right button "down"](Petz-Interface-Bugs-Original-Right-Click-Menu-Leaves-The-Button-Down) | The right button stays recorded as held after a right-click menu. |
 
 ### Port
+
+- [Colour swatches shifted between rows](Petz-Interface-Bugs-Port-Color-Swatches-Shifted-Between-Rows)
+- [Options panels outside the visible game area](Petz-Interface-Bugs-Port-Options-Panels-Outside-Visible-Area)
+- [Debug room outlines were offset from the displayed scene](Petz-Interface-Bugs-Port-Debug-Room-Geometry-Offset)
+- [Debug room labels overlapped](Petz-Interface-Bugs-Port-Debug-Room-Labels-Overlap)
+- [Intro centered in a stale work area](Petz-Interface-Bugs-Port-Intro-Centered-In-Stale-Work-Area)
 
 | Bug | Summary |
 | --- | --- |
