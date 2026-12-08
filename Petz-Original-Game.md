@@ -62,6 +62,8 @@ with its own source evidence and regression limits.
 
 ### Pets
 
+- [Stock cat coats use inconsistent texture and inheritance definitions](Petz-Pets-Bugs-Original-Stock-Cat-Coat-Definitions)
+
 | Bug | Summary |
 | --- | --- |
 | [Releasing a pet shifts its body before choosing the landing](Petz-Pets-Bugs-Original-Release-Shifts-The-Body-Before-The-Landing) | State9's release branch skips the scruff alignment, so a released pet can take a longer landing. |

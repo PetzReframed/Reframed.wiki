@@ -36,6 +36,8 @@ Each playscene has its own props, hosts and activities. These pages describe how
 
 ## Bugs
 
+- [Wild West weather selector rejected sandstorms](Petz-World-Bugs-Port-Wild-West-Weather-Selector)
+
 For defects across all Petz 5 systems, see the [original-game bug index](Petz-Original-Game#bugs-of-the-original-game).
 
 ### Original
@@ -110,6 +112,7 @@ For defects across all Petz 5 systems, see the [original-game bug index](Petz-Or
 
 - [Hidden lair anchors fell inside widescreen rooms](Petz-World-Bugs-Port-Widescreen-Hidden-Lairs)
 - [Activity regions stayed inside the original room](Petz-World-Bugs-Port-Extended-Room-Activity-Regions-Stayed-Small)
+- [Pets walked out of view in cropped widescreen rooms](Petz-World-Bugs-Port-Widescreen-Pets-Walked-Out-Of-View)
 - [Items fell from widescreen ledges after room travel](Petz-World-Bugs-Port-Widescreen-Ledge-Items-Fell-After-Travel)
 - [The widescreen Beach's left floor began at the umbrella's foot](Petz-World-Bugs-Port-Widescreen-Beach-Left-Floor)
 - [The floor ran up the walls in the widescreen Arabia room's added sides](Petz-World-Bugs-Port-Widescreen-Arabia-Wall-Floor)
@@ -154,6 +157,7 @@ For defects across all Petz 5 systems, see the [original-game bug index](Petz-Or
 - [Bright block beside the nighttime Family Room window latch](Petz-World-Bugs-Port-Widescreen-Family-Room-Night-Window-Glare)
 - [Beach ambience starts at the old frame](Petz-World-Bugs-Port-Beach-Ambience-Starts-At-Old-Frame)
 - [Restored Beach ambience kept daytime colours at night](Petz-World-Bugs-Port-Restored-Beach-Daytime-Fixtures-At-Night)
+- [Restored Wild West props kept daytime colours at night](Petz-World-Bugs-Port-Restored-Wild-West-Daytime-Props-At-Night)
 - [Plan 24 had no docking route for the Wild West trough](Petz-World-Bugs-Port-Wild-West-Trough-Drinking-Dock)
 
 | Bug | Summary |

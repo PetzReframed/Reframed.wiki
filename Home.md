@@ -42,6 +42,7 @@ Commands in these guides run from the root of the repository.
 
 #### [Pets](Petz-Pets)
 
+- [Stock breed appearance](Petz-Pets-Breed-Appearance)
 - [Adoption](Petz-Pets-Adoption)
 - [Affinity Goals](Petz-Pets-Affinity)
 - [Native behavior-trait values](Petz-Pets-Behavior-Traits)

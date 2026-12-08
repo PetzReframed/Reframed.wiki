@@ -367,6 +367,11 @@ the original edge. It updates the native rectangle vectors, selection weights
 and aggregate bounds together. Gameplay and the debug region overlay therefore
 use the same extended data.
 
+The added rectangles keep only the part of the room the window shows, so pets
+choose spots the player can see. A window that hides part of a wing or of the
+added floor narrows them, a wholly hidden rectangle is left out, and a resize
+fits them again at the next update. The authored rectangles stay exact.
+
 The debug overlay joins touching or overlapping boxes of the same activity into
 one outline per connected area. It keeps gaps, obstacle holes and different
 activity purposes separate. This removes internal divisions caused by small
@@ -465,9 +470,11 @@ the larger backdrop loads.
 - [Exiting a widescreen room tried to resize a destroyed window](Petz-World-Bugs-Port-Widescreen-Close-Retired-Window)
 
 - [Restored Beach ambience kept daytime colours at night](Petz-World-Bugs-Port-Restored-Beach-Daytime-Fixtures-At-Night)
+- [Restored Wild West props kept daytime colours at night](Petz-World-Bugs-Port-Restored-Wild-West-Daytime-Props-At-Night)
 - [Items fell from widescreen ledges after room travel](Petz-World-Bugs-Port-Widescreen-Ledge-Items-Fell-After-Travel)
 - [Hidden lair anchors fell inside widescreen rooms](Petz-World-Bugs-Port-Widescreen-Hidden-Lairs)
 - [Activity regions stayed inside the original room](Petz-World-Bugs-Port-Extended-Room-Activity-Regions-Stayed-Small)
+- [Pets walked out of view in cropped widescreen rooms](Petz-World-Bugs-Port-Widescreen-Pets-Walked-Out-Of-View)
 - [The widescreen Beach's left floor began at the umbrella's foot](Petz-World-Bugs-Port-Widescreen-Beach-Left-Floor)
 - [The floor ran up the walls in the widescreen Arabia room's added sides](Petz-World-Bugs-Port-Widescreen-Arabia-Wall-Floor)
 - [The dishwasher's top was not a ledge in the widescreen restored Kitchen](Petz-World-Bugs-Port-Widescreen-Kitchen-Dishwasher-Top-No-Ledge)
