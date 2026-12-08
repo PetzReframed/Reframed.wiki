@@ -950,6 +950,7 @@ not yet observed.
 
 ## Bugs
 
+- [Dropping a Christmas decoration stopped the game](Petz-World-Bugs-Port-Christmas-Decoration-Drop-Crash) (port): Tree ejection did not reach the inherited ornament and light physics handler.
 - [Legacy Easter Basket shifts when restored](Petz-World-Bugs-Original-Easter-Basket-Shifts-When-Restored) (original game): Every save and reload moves a resting Easter Basket one pixel right and ten down.
 - [Legacy Easter Basket descends when its Egg is taken](Petz-World-Bugs-Original-Easter-Basket-Descends-When-Its-Egg-Is-Taken) (original game): Each refill after its Egg is taken moves the Easter Basket nine pixels down.
 - [A Surprise lid left out of its present can never be put away](Petz-World-Bugs-Original-Surprise-Lid-Can-Never-Be-Put-Away) (original game): A lid lifted out of its present is refused by the Case and stays in the room for good.

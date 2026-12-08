@@ -767,6 +767,10 @@ See [the check](Petz-Testing-Mobile-Layout#port-windows-under-the-games-dialogs)
 
 ## Bugs
 
+- [Cropped rooms shook as page scrollbars changed](Petz-Interface-Bugs-Port-Cropped-Room-Scrollbar-Shake) (port).
+- [Cropping a room moved mounted items](Petz-Interface-Bugs-Port-Cropped-Room-Mounted-Items-Moved) (port).
+- [Expanding a room exposed the previous room](Petz-Interface-Bugs-Port-Expanded-Room-Stale-Pixels) (port).
+
 - [Cropped rooms kept boundaries outside the visible window](Petz-Interface-Bugs-Port-Cropped-Rooms-Kept-Hidden-Boundaries) (port): The game used hidden room edges after the page cropped its presentation.
 
 - [A minimized game stayed hidden until the page was reloaded](Petz-Interface-Bugs-Port-Minimized-Game-Stayed-Hidden) (port): A minimized window had no way back.
