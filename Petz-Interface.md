@@ -58,6 +58,7 @@ For defects across all Petz 5 systems, see the [original-game bug index](Petz-Or
 describes how room cropping follows the available browser or desktop window.
 
 - [Colour swatches shifted between rows](Petz-Interface-Bugs-Port-Color-Swatches-Shifted-Between-Rows)
+- [The Moonshine engine fetch rejected its own notices file](Petz-Interface-Bugs-Port-Moonshine-Engine-Fetch-Rejected-Its-Notices)
 - [Options panels outside the visible game area](Petz-Interface-Bugs-Port-Options-Panels-Outside-Visible-Area)
 - [Debug room outlines were offset from the displayed scene](Petz-Interface-Bugs-Port-Debug-Room-Geometry-Offset)
 - [Debug room labels overlapped](Petz-Interface-Bugs-Port-Debug-Room-Labels-Overlap)

@@ -1312,6 +1312,7 @@ unchanged, and a press in the game still goes to the game. See
 - [Go To put the home scenes above their separator](Petz-Interface-Bugs-Port-Go-To-Put-The-Home-Scenes-Above-Their-Separator) (port): The scene rows were inserted at fixed places instead of after the first separator.
 - [Every toy word made a pet fetch a shell (Petz 4 voice commands)](Petz-Interface-Bugs-Original-Every-Toy-Word-Fetches-A-Shell) (original game): Petz 4 answers every toy word with a search for a shell.
 - [One loud sound made Petz 4 pets react to "a sound" forever](Petz-Interface-Bugs-Original-One-Loud-Sound-Is-Heard-Forever) (original game): After one unrecognized sound, Petz 4 pets react to "a sound" on every update.
+- [The Moonshine engine fetch rejected its own notices file](Petz-Interface-Bugs-Port-Moonshine-Engine-Fetch-Rejected-Its-Notices) (port): The pinned hash of the tracked notices did not follow a change of their text.
 - [A right-click menu leaves the right button "down"](Petz-Interface-Bugs-Original-Right-Click-Menu-Leaves-The-Button-Down) (original game): The right button stays recorded as held after a right-click menu.
 - [A Bunny cat or Pig dog stopped the game where its icon is shown](Petz-Interface-Bugs-Port-Bunny-Cat-Or-Pig-Dog-Icon-Stopped-The-Game) (port): LoadBitmapA served only the executable's bitmaps.
 - [Page menu clicks were lost while the game held the mouse capture](Petz-Interface-Bugs-Port-Page-Menu-Clicks-Lost-While-The-Game-Held-The-Capture) (port): Clicks on the page's menus went to the window holding the capture.
