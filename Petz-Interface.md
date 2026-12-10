@@ -24,6 +24,8 @@ These pages describe the controls players use to manage pets, take pictures and 
 
 ## Bugs
 
+- [Popups clipped by the visible room](Petz-Interface-Bugs-Port-Popups-Clipped-By-Visible-Room) (port): Colour and Go To menus fitted the full workspace instead of the visible window.
+
 - [A missing selected supply-case skin blocked startup](Petz-Interface-Bugs-Port-Missing-Selected-Skin-Blocks-Startup) (port): Recover with the default skin when the saved selection cannot be found.
 
 For defects across all Petz 5 systems, see the [original-game bug index](Petz-Original-Game#bugs-of-the-original-game).

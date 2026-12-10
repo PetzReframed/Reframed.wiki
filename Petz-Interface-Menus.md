@@ -1306,6 +1306,8 @@ unchanged, and a press in the game still goes to the game. See
 
 ## Bugs
 
+- [Popups clipped by the visible room](Petz-Interface-Bugs-Port-Popups-Clipped-By-Visible-Room) (port): Colour and Go To menus fitted the full workspace instead of the visible window.
+
 - [A missing selected supply-case skin blocked startup](Petz-Interface-Bugs-Port-Missing-Selected-Skin-Blocks-Startup) (port): A saved skin path could bypass the default-skin fallback after its file disappeared.
 - [Colour swatches shifted between rows](Petz-Interface-Bugs-Port-Color-Swatches-Shifted-Between-Rows) (port): Two-digit colour labels moved their swatches out of alignment.
 - [Go To menus and More Scenes lists leak icon bitmaps](Petz-Interface-Bugs-Original-Go-To-Menus-Leak-Icon-Bitmaps) (original game): The Go To menus and the More Scenes list lose their scene icon bitmaps in four paths.

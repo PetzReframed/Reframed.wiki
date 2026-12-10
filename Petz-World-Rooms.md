@@ -162,6 +162,8 @@ on the real Banner. The option that shows or hides the Banner is described in
 
 ## Bugs
 
+- [Circus machine background patches](Petz-World-Bugs-Port-Circus-Machine-Background-Patches): Pump and dial frames carried old tent and floor pixels over the wider room painting.
+
 - [Area backdrop allocations survive scene reload and destruction](Petz-World-Bugs-Original-Area-Backdrops-Are-Never-Released) (original game): A room's day, night and dusk backdrops are never released.
 - [Removing an absent ledge corrupts the room list](Petz-World-Bugs-Original-Removing-An-Absent-Ledge-Corrupts-The-List) (original game): Removing a ledge that is not in the room damages the ledge list.
 - [Wild West pump pushes passing pets down to its base](Petz-World-Bugs-Original-Wild-West-Pump-Pushes-Pets-Down) (original game): The floor map under the pump pulls a passing pet down by up to 174 pixels.

@@ -366,6 +366,7 @@ covers the page (see [testing](Petz-Testing-Rooms-General#scene-module-travel)).
 
 ## Bugs
 
+- [Saved Desktop scene stopped startup](Petz-World-Bugs-Port-Saved-Desktop-Scene-Stopped-Startup) (port): Saved-scene restoration bypassed Desktop entry, and browser startup could select the unavailable Desktop scene.
 - [Go To menus and More Scenes lists leak icon bitmaps](Petz-Interface-Bugs-Original-Go-To-Menus-Leak-Icon-Bitmaps) (original game): The Go To menus and the More Scenes list lose their scene icon bitmaps in four paths.
 - [Go To put the home scenes above their separator](Petz-Interface-Bugs-Port-Go-To-Put-The-Home-Scenes-Above-Their-Separator) (port): The scene rows were inserted at fixed places instead of after the first separator.
 - [Pet missing after Case admission and Temple travel](Petz-World-Bugs-Port-Pet-Missing-After-Case-Admission-And-Temple-Travel) (port): A check took a pet waiting at the closed Case Door as admitted; travel put it back in the Case.

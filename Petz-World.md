@@ -36,6 +36,12 @@ Each playscene has its own props, hosts and activities. These pages describe how
 
 ## Bugs
 
+- [Circus machine background patches](Petz-World-Bugs-Port-Circus-Machine-Background-Patches): Pump and dial frames carried old tent and floor pixels over the wider room painting.
+
+- [Saved Desktop scene stopped startup](Petz-World-Bugs-Port-Saved-Desktop-Scene-Stopped-Startup): Restore through Desktop entry when supported, or reopen the Family Room in the browser.
+
+- [A pet playing with a plush toy stops the game](Petz-World-Bugs-Port-Plush-Pet-Action-Routing): Missing cat and dog action routes in plush behavior.
+
 - [Wild West weather selector rejected sandstorms](Petz-World-Bugs-Port-Wild-West-Weather-Selector)
 
 For defects across all Petz 5 systems, see the [original-game bug index](Petz-Original-Game#bugs-of-the-original-game).
