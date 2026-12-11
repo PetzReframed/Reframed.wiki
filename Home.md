@@ -242,7 +242,12 @@ Commands in these guides run from the root of the repository.
 - [Feeding: high chairs, bottles, spoons and care fields](Babyz-Feeding)
 - [Sleep and the Nursery's crib](Babyz-Sleep)
 - [Toys: the hand, the offer and the baby's play](Babyz-Toys)
+- [The dolls' models](Babyz-Doll-Models)
 - [Browser storage, Back Up and Restore](Babyz-Storage)
+- [Voice recognition and the ViaVoice controls](Babyz-Voice-Recognition)
+- [Photos and the Baby Book](Babyz-Photos-And-Baby-Book)
+- [Songs and the Record Player](Babyz-Songs)
+- [Clothing](Babyz-Clothing)
 - [Bugs](Babyz#bugs)
 
 ### Project-wide
