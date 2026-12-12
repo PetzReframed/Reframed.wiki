@@ -6,7 +6,7 @@ Ownership of the native surface lookup and the initialisation of the main backin
 
 ## Native surface lookup ownership
 
-`NativeSurfaceLookups` in [line-surface.js](https://github.com/PetzReframed/Reframed/blob/main/web/petz/line-surface.js) owns retained
+`NativeSurfaceLookups` in [line-surface.js](https://github.com/PetzReframed/Reframed/blob/main/web/shared/line-surface.js) owns retained
 circle and line fuzz tables for an explicit shared native context. Reuse that
 owner across ports and actors; do not construct it again when reseeding its
 random provider:
