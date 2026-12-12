@@ -472,6 +472,7 @@ the larger backdrop loads.
 
 ## Bugs
 
+- [Wall decorations moved when changing room sizes](Petz-World-Bugs-Port-Wall-Items-On-Room-Switch)
 - [Exiting a widescreen room tried to resize a destroyed window](Petz-World-Bugs-Port-Widescreen-Close-Retired-Window)
 
 - [Restored Beach ambience kept daytime colours at night](Petz-World-Bugs-Port-Restored-Beach-Daytime-Fixtures-At-Night)

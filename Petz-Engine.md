@@ -50,6 +50,7 @@ For defects across all Petz 5 systems, see the [original-game bug index](Petz-Or
 | [An endless pickup retry writes past a layered script buffer](Petz-Engine-Bugs-Original-Pickup-Retry-Overruns-A-Layered-Script-Buffer) | An endless pickup retry fills a layered script stack and writes past it. |
 | [A saved age or fatness outside 0 to 100 shapes the pet without a limit](Petz-Engine-Bugs-Original-Age-Or-Fatness-Outside-0-To-100-Shapes-The-Pet) | An edited age or fatness outside 0 to 100 shapes the pet without a limit. |
 | [A history sample in the future blocks that tag](Petz-Engine-Bugs-Original-Future-History-Sample-Blocks-Its-Tag) | A history sample moved past the clock blocks new samples of its tag. |
+| [Missing adult cat sounds](Petz-Engine-Bugs-Original-Missing-Cat-Sounds) | Five breeds name missing or unreachable recordings. The port corrects the names, uses matching calls or looks up the named breed. |
 | [Two dog breeds' sound lists name sounds that cannot be found](Petz-Engine-Bugs-Original-Sound-List-Rows-Name-Sounds-That-Cannot-Be-Found) | Seven rows of the Dachshund's and the Jack Russell's sound lists are silent in the original. Reframed corrects their names. |
 
 ### Port
