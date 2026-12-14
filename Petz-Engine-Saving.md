@@ -407,5 +407,6 @@ boundary (locomotion tests and original-source checks cover it).
 
 ## Bugs
 
+- [A pet that failed to load could stop startup](Petz-Engine-Bugs-Port-Failed-Breed-Admission) (port)
 - [Daily history evicts snapshots without freeing their storage](Petz-Engine-Bugs-Original-Daily-History-Leaks-Evicted-Snapshots) (original game): The daily history drops its oldest snapshot without freeing it.
 - [A history sample in the future blocks that tag](Petz-Engine-Bugs-Original-Future-History-Sample-Blocks-Its-Tag) (original game): A history sample moved past the clock blocks new samples of its tag.

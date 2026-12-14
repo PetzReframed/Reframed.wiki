@@ -960,6 +960,8 @@ and restoration checks described above.
 
 ## Bugs
 
+- [The Yarn Ball string was compressed or missing](Petz-World-Bugs-Port-Yarn-String)
+
 - [Drawing recolored coal stopped the game](Petz-World-Bugs-Port-Colored-Coal-Drawing-Stopped-The-Game): The private sprite list did not expose the pointer array required by frame selection.
 - [Restoring colored coal stopped initialization](Petz-World-Bugs-Port-Colored-Coal-Save-Initialization): The initialization dispatcher omitted the redraw callback used by saved-color restoration.
 

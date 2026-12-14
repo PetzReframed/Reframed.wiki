@@ -188,6 +188,8 @@ snow (both runtimes, no pets; 4.2–7.0 before). That is still below 20.
 
 ## Bugs
 
+- [Repeated rain and snow in the Petz 4 Family Room window](Petz-World-Bugs-Port-Family-Window-Weather)
+
 - [Wild West weather selector rejected sandstorms](Petz-World-Bugs-Port-Wild-West-Weather-Selector)
 
 - [A toy in the air slowed the weather rooms nearly to a stop](Petz-Performance-Bugs-Port-Things-In-The-Air-Slowed-The-Weather-Rooms) (port): Scene order took its slow path while a toy was in the air.

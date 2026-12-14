@@ -130,6 +130,8 @@ Case interaction.
 
 ## Bugs
 
+- [Custom Case colors obscure pet icons](Petz-World-Bugs-Port-Custom-Case-Colors-Obscure-Pet-Icons)
+- [Pet paging arrows stay blue on a custom Case background](Petz-World-Bugs-Port-Case-Paging-Arrow-Colors)
 - [Case buttons overlap the custom skin frame](Petz-World-Bugs-Port-Case-Buttons-Overlap-Custom-Skin-Frame)
 
 - [The Case takes a Hermit Crab it cannot show, and the game crashes](Petz-World-Bugs-Original-Case-Takes-A-Hermit-Crab-And-Crashes) (original game): The Case accepts a Hermit Crab it cannot show, and pressing its row crashes the game.

@@ -7,7 +7,7 @@ Petz 5 and Oddballz share the game chooser, browser windows and tools for managi
 | Page | Contents |
 | --- | --- |
 | [Backup and restore](Interface-Backup-And-Restore) | Backup contents, how the game restores them, the choice of making files for an original game instead, and when it reminds players to save a backup. |
-| [File > Local Files](Interface-Local-Files) | Files players import and files the game saves. |
+| [File > File Manager](Interface-Local-Files) | Files players import and files the game saves. |
 | [The Music Box Jukebox](Interface-Music-Box-Jukebox) | Playback controls, track selection and limits of the Music Box Jukebox. |
 | [The page around the game and its windows](Interface-Page-And-Windows) | The browser page, shared window controls and how the port draws game dialogs. |
 | [File > Picture Gallery](Interface-Picture-Gallery) | How both games display pictures saved in the current browser. |
@@ -18,6 +18,11 @@ Petz 5 and Oddballz share the game chooser, browser windows and tools for managi
 
 | Bug | Summary |
 | --- | --- |
+| [Base Game sound previews could be silent](Interface-Bugs-Port-Sound-Previews) | The browser received an object instead of WAV bytes. |
+| [A pet with a WAV-only folder could be silent](Interface-Bugs-Port-Missing-Sound-List) | The pet needed a sound list before it could play any recordings. |
+| [An assigned folder could miss pet sounds](Interface-Bugs-Port-Assigned-Pet-Sound-Lists) | A breed could use different filenames for the same actions. |
+| [Room sounds could stop the game](Interface-Bugs-Port-Custom-Sounds-On-Room-Objects) | Custom pet sound lookup could read outside a room object's storage. |
+| [A second click could miss a folder](Interface-Bugs-Port-File-Manager-Folder-Navigation) | File Manager replaced the folder button between clicks. |
 | [A Repeat mode change reached only one of two Music Boxes](Interface-Bugs-Port-Repeat-Mode-Reached-Only-One-Music-Box) | Only the box whose window was open followed a Repeat change. |
 | [A browser too old for the game's scripts showed the loading line for ever](Interface-Bugs-Port-Old-Browser-Showed-The-Loading-Line-For-Ever) | Browsers that could not run the game scripts continued to show the loading message. |
 | [Error reports hid the browser's version numbers](Interface-Bugs-Port-Error-Reports-Hid-The-Browser-Version) | Error reports replaced version numbers in the browser’s user agent with `[path]`. |

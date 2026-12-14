@@ -207,7 +207,7 @@ Commands in these guides run from the root of the repository.
 #### [Interface](Interface)
 
 - [Backup and restore](Interface-Backup-And-Restore)
-- [File > Local Files](Interface-Local-Files)
+- [File > File Manager](Interface-Local-Files)
 - [The Music Box Jukebox](Interface-Music-Box-Jukebox)
 - [The page around the game and its windows](Interface-Page-And-Windows)
 - [File > Picture Gallery](Interface-Picture-Gallery)
