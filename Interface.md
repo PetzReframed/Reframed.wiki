@@ -18,6 +18,9 @@ Petz 5 and Oddballz share the game chooser, browser windows and tools for managi
 
 | Bug | Summary |
 | --- | --- |
+| [Returned Petz was missing from File Manager](Interface-Bugs-Port-Returned-Pet-Files) | Backups included returned copies that players could not remove. |
+| [A pet could stay silent after choosing a voice](Interface-Bugs-Port-Muted-Pet-Voice) | A missing sound list prevented playback from reaching the selected folder. |
+| [Sound folder errors hid the failing file](Interface-Bugs-Port-Sound-Folder-Errors) | A rejected action list could be reported as a damaged WAV. |
 | [Base Game sound previews could be silent](Interface-Bugs-Port-Sound-Previews) | The browser received an object instead of WAV bytes. |
 | [A pet with a WAV-only folder could be silent](Interface-Bugs-Port-Missing-Sound-List) | The pet needed a sound list before it could play any recordings. |
 | [An assigned folder could miss pet sounds](Interface-Bugs-Port-Assigned-Pet-Sound-Lists) | A breed could use different filenames for the same actions. |

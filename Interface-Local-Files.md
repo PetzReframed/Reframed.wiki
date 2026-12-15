@@ -452,6 +452,16 @@ texts. The file keeps them. How the game treats such values is recorded with the
 [original-game fixes](Petz-Engine-Bugs-Original-Age-Or-Fatness-Outside-0-To-100-Shapes-The-Pet).
 Everything else in the file is checked as for any pet file.
 
+**Returned Petz.** Select a returned file and choose **Move to Petz** on
+the toolbar or right-click menu. The pet goes back into the main **Petz**
+folder and the Case with neglect reset. If the same pet is already in
+Petz, including in a disabled folder, the returned copy stays where it is.
+
+You can also download or permanently delete a returned copy.
+Check the filename and confirm **Delete**.
+A pet in **Petz** with the same name stays in the game. Future backups
+omit the deleted copy. Existing backup archives keep their contents.
+
 *Download and Delete.* **Download** (or Enter) gives the pet's saved file, as the
 game last saved it. **Delete** (or the Delete key) removes the pet for good, after
 a question in the window: "Delete <name> for good? <name> leaves the game and its
@@ -515,8 +525,11 @@ Opening another recording or leaving the folder also stops playback.
 
 For a folder of loose WAVs, name each clip like the recording it replaces. Import strips extra WAV chunks and converts mono 22,050 Hz
 Microsoft and IMA ADPCM recordings to 16-bit PCM. A clip can
-take up to 256 KB. Each folder can hold 1,024 clips. The library can hold 16
-sound folders and 16 MB of packed sound data.
+take up to 16 MB before and after conversion. If an import fails, the
+window names the recording or sound list that failed. A packed folder can
+hold up to 1,024 clips and 32 MB including filenames and the sound list.
+The library can hold 128 folders and 128 MB of packed sound data in total,
+subject to the overall File Manager storage limit.
 
 For a legacy hex pack, upload the enclosing folder or archive with its
 original layout. File Manager recognises a `ptzfiles/cat/<set>` or
@@ -534,6 +547,8 @@ Select a pet under **Petz** or open a breed row under **Breeds: Catz** or
 **Breeds: Dogz** and choose **Sound Folder**. Pet assignments follow the
 saved pet identifier. A folder with a sound list matches the action by its
 position in that list, even when the breed uses a different filename.
+If the pet's original list is missing, an assigned Base Game voice or
+a folder with an action list can still play on the next matching action.
 A folder of loose WAVs matches by filename. Either kind of folder can replace
 just one sound. It tries the pet assignment, the breed assignment, the pet's named pack
 and finally the normal game recording. Music Box songs remain in Songz.
@@ -920,6 +935,9 @@ what they cover is in [Local Files checks](Testing-Local-Files#local-files). The
 ## Bugs
 
 - [Disabled pets remained in the running game](Interface-Bugs-Port-File-Manager-Live-Switches)
+- [Returned Petz was missing from File Manager](Interface-Bugs-Port-Returned-Pet-Files)
+- [A pet could stay silent after choosing a voice](Interface-Bugs-Port-Muted-Pet-Voice)
+- [Sound folder errors hid the failing file](Interface-Bugs-Port-Sound-Folder-Errors)
 - [Base Game sound previews could be silent](Interface-Bugs-Port-Sound-Previews)
 - [A pet with a WAV-only folder could be silent](Interface-Bugs-Port-Missing-Sound-List)
 - [An assigned folder could miss pet sounds](Interface-Bugs-Port-Assigned-Pet-Sound-Lists)
