@@ -749,6 +749,8 @@ See [the Music Box in the port](Petz-World-Toys-In-The-Port#the-music-box-in-the
 
 ## Bugs
 
+- [Phone certificates and the heart announcement could be cut off](Petz-Pets-Bugs-Port-Phone-Certificates)
+
 - [Manually edited odd eyes lose their pair during inheritance](Petz-Pets-Bugs-Original-Odd-Eyes-Lose-Their-Pair-In-Inheritance) (original game): Inheritance copies one iris colour to both eyes, so edited odd eyes are not inherited as a pair.
 - [A litter that becomes due in the room goes to an empty Nursery](Petz-Pets-Bugs-Original-Litter-Due-In-A-Room-Goes-To-An-Empty-Nursery) (original game): A litter that falls due while the mother is out leads to an empty Nursery.
 - [Automatic nesting and put-to-bed searches use an empty candidate list](Petz-Pets-Bugs-Original-Nesting-And-Put-To-Bed-Search-An-Empty-List) (original game): The nesting and put-to-bed filters pass an empty candidate list, so automatic searches fail.
