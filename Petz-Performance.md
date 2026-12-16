@@ -151,6 +151,7 @@ For defects across all Petz 5 systems, see the [original-game bug index](Petz-Or
 
 | Bug | Summary |
 | --- | --- |
+| [Scene list growth bypassed a replacement pointer writer](Petz-Performance-Bugs-Port-Scene-Vector-Writer) | Direct stores skipped the remaining callbacks after the first slot. |
 | [Compressed packets were missing from the transfer memory budget](Petz-Performance-Bugs-Port-Compressed-Packet-Memory-Budget) | Admission counted reconstructed files without the compressed inputs held alongside them. |
 | [The banner's text was drawn in full for every changed rectangle](Petz-Performance-Bugs-Port-Banner-Text-Redrawn-For-Every-Changed-Rectangle) | Each raindrop crossing a tip banner redrew the banner's whole text. |
 | [A toy in the air slowed the weather rooms nearly to a stop](Petz-Performance-Bugs-Port-Things-In-The-Air-Slowed-The-Weather-Rooms) | Scene order took its slow path while a toy was in the air. |
