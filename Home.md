@@ -241,6 +241,7 @@ Commands in these guides run from the root of the repository.
 - [Travel between the rooms](Babyz-Travel)
 - [Feeding: high chairs, bottles, spoons and care fields](Babyz-Feeding)
 - [Sleep and the Nursery's crib](Babyz-Sleep)
+- [Illness and the chicken pox](Babyz-Illness)
 - [Toys: the hand, the offer and the baby's play](Babyz-Toys)
 - [The dolls' models](Babyz-Doll-Models)
 - [The baby drawn live](Babyz-Live-Drawing)
