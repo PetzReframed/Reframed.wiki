@@ -102,6 +102,7 @@ Commands in these guides run from the root of the repository.
 
 #### [Interface](Petz-Interface)
 
+- [AI Asset Editor and the Test Pen](Petz-Interface-Asset-Editor)
 - [Browser storage design](Petz-Interface-Browser-Storage-Design)
 - [Browser pet storage](Petz-Interface-File-Storage)
 - [The Help menu and Petz Profile](Petz-Interface-Help-And-Profile)
