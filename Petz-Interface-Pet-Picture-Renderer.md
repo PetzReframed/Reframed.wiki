@@ -22,7 +22,7 @@ The pet's two definitions (adult and juvenile), its age and its fatness come fro
 ([`pet-save.js`](https://github.com/PetzReframed/Reframed/blob/main/web/petz/pet-save.js) `inspectPetAppearance`). Its breed's resources come from the game's
 built bundle, read through the game's own loader ([`native-application-loader.js`](https://github.com/PetzReframed/Reframed/blob/main/web/petz/native-application-loader.js),
 every file checked against the manifest's size and SHA-256) and made into the provider the game makes, the Bunny's with
-its look textures. The model is the one [Tools > Editor](Petz-Interface-Pet-Editor#the-preview) draws
+its look textures. The model is the one [Tools > Basic Petz Editor](Petz-Interface-Pet-Editor#the-preview) draws
 ([`preview-model.js`](https://github.com/PetzReframed/Reframed/blob/main/web/petz/editor/preview-model.js) and
 [`individual-model.js`](https://github.com/PetzReframed/Reframed/blob/main/web/petz/individual-model.js) `individualRenderer`), drawn in Node at the game's size
 on a transparent background by a software canvas

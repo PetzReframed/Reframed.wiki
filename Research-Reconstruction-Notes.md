@@ -861,7 +861,7 @@ support and the playroom loop remains unchanged.
    undo/redo, including removal/restoration of appended PE sections. Per the
    user's choice, bounded history evicts oldest steps and exposes discard and
    remaining-history counts; it never discards the document's original bytes.
-   The [pet editor](Petz-Interface-Pet-Editor) is the game's Tools > Editor
+   The [pet editor](Petz-Interface-Pet-Editor) is the game's Tools > Basic Petz Editor
    ([its file handling](Petz-Formats-Save-Formats#the-pet-editor)). Its visual interface provides rendered body-part selection,
    native palette and texture controls, size/proportion editing and preview-checked
    undo transactions. Multi-part/visible native-group selections support one-step
