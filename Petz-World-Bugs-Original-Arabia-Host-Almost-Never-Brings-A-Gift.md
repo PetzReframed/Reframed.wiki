@@ -74,7 +74,7 @@ never seen.
   [testing](Petz-Testing-Rooms-Beach-South-Seas-And-Arabia#arabia-host-gift-attachment-and-retained-references)).
   No natural gift was waited for in the browser: the rate is derived from the
   branches, not measured. A Scarab can be had at once with
-  [Cheat Options > Rooms > Room items](Petz-Interface-Menus#native-page-menus-go-to-and-options).
+  [Scene > Room Items...](Petz-Interface-Menus#native-page-menus-go-to-and-options).
 
 ## Arabia's rare Scarab gifts
 
