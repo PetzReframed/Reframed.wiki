@@ -18,6 +18,7 @@ Petz 5 and Oddballz share the game chooser, browser windows and tools for managi
 
 | Bug | Summary |
 | --- | --- |
+| [Petz 4 clothing could fail to import or lose its pattern](Interface-Bugs-Port-Clothing-Templates-And-Textures) | Renamed garments and separate cat and dog sizes could fail import. Added BMPs inside the garment could be skipped. |
 | [File Manager refused custom clothing with a different shape](Interface-Bugs-Port-Custom-Clothing-Geometry) | A garment with its own ID could fail the checks for the original item's shape and closet frames. |
 | [Delete was unavailable for multiple selected Petz](Interface-Bugs-Port-File-Manager-Pet-Selection) | The toolbar, context menu and Delete key required a single file. |
 | [Returned Petz was missing from File Manager](Interface-Bugs-Port-Returned-Pet-Files) | Backups included returned copies that players could not remove. |

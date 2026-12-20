@@ -407,11 +407,15 @@ Incompatible original host costumes can use the built-in definition.
 Select the file to see a compatibility notice.
 
 A garment with its own ID can replace one Add Clothing model with another.
-It can use a different clothing slot, one shared anchor or separate dog
-and cat anchors, and its own connected geometry. This import path accepts
-up to 16 textures, 64 balls including the anchor and 128 lines. It uses
-three size values and no remap table. Stock replacements still keep the
-original slot and attachments.
+It can use a different clothing slot and its own connected geometry.
+Cats and dogs can share the same three size values and anchor or use
+separate ones. This import path accepts up to 16 textures, 64 balls
+including the anchor and 128 lines. It expects no remap table. Stock
+replacements still keep the original slot and attachments.
+
+A garment can carry its own indexed BMP patterns inside the `.clo`.
+File Manager loads these automatically. If a pattern comes as a
+separate BMP, add it to **Textures** with its original filename.
 
 **Pigz and Bunnyz.** Add a pig or bunny breed as `.pig` or `.bunny`. A breed made
 from the original Pig.dog or Bunny.cat can also use its original extension.
@@ -1008,6 +1012,7 @@ what they cover is in [Local Files checks](Testing-Local-Files#local-files). The
 - [Loose toys and clothes could stop the game during a palette swap](Interface-Bugs-Port-Item-Palette-Drawing)
 - [Disabled pets remained in the running game](Interface-Bugs-Port-File-Manager-Live-Switches)
 - [File Manager refused custom clothing with a different shape](Interface-Bugs-Port-Custom-Clothing-Geometry)
+- [Petz 4 clothing could fail to import or lose its pattern](Interface-Bugs-Port-Clothing-Templates-And-Textures)
 - [Delete was unavailable for multiple selected Petz](Interface-Bugs-Port-File-Manager-Pet-Selection)
 - [Returned Petz was missing from File Manager](Interface-Bugs-Port-Returned-Pet-Files)
 - [A pet could stay silent after choosing a voice](Interface-Bugs-Port-Muted-Pet-Voice)
