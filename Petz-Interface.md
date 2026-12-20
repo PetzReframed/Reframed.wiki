@@ -25,6 +25,7 @@ These pages describe the controls players use to manage pets, take pictures and 
 
 ## Bugs
 
+- [Restore Original Colors left painted fur looking different](Petz-Interface-Bugs-Port-Restore-Painted-Coats) (port, fixed).
 - [The browser menu opened over the Toy Case menu](Petz-Interface-Bugs-Port-Toy-Case-Context-Menu)
 - [File Manager changed size in the Editor folder](Petz-Interface-Bugs-Port-Editor-Folder-Window-Size)
 

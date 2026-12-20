@@ -18,6 +18,8 @@ Petz 5 and Oddballz share the game chooser, browser windows and tools for managi
 
 | Bug | Summary |
 | --- | --- |
+| [File Manager refused custom clothing with a different shape](Interface-Bugs-Port-Custom-Clothing-Geometry) | A garment with its own ID could fail the checks for the original item's shape and closet frames. |
+| [Delete was unavailable for multiple selected Petz](Interface-Bugs-Port-File-Manager-Pet-Selection) | The toolbar, context menu and Delete key required a single file. |
 | [Returned Petz was missing from File Manager](Interface-Bugs-Port-Returned-Pet-Files) | Backups included returned copies that players could not remove. |
 | [A pet could stay silent after choosing a voice](Interface-Bugs-Port-Muted-Pet-Voice) | A missing sound list prevented playback from reaching the selected folder. |
 | [File Manager rejected Resource sound lists](Interface-Bugs-Port-Imported-Sound-List-Paths) | A valid voice could fail to import because of its sound root or slashes. |
