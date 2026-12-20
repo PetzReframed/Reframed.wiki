@@ -29,6 +29,7 @@ These pages describe the controls players use to manage pets, take pictures and 
 - [File Manager changed size in the Editor folder](Petz-Interface-Bugs-Port-Editor-Folder-Window-Size)
 
 - [A saved eyelid color masked a new coat during blinks](Petz-Interface-Bugs-Port-Asset-Editor-Eyelids)
+- [The Test Pen started at the saved age after selecting Child or Adult](Petz-Interface-Bugs-Port-Editor-Trial-Age)
 - [Pets moved outside the live Test Pen](Petz-Interface-Bugs-Port-Asset-Editor-Playpen-Bounds)
 - [The room shifted sideways after closing the AI Asset Editor](Petz-Interface-Bugs-Port-Asset-Editor-Room-Return)
 
