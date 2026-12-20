@@ -11,6 +11,10 @@ All figures come from one development machine with 12 logical processors that ra
 measurements; the load is given where it was recorded. Elapsed times include waits and are not comparable between
 sections.
 
+## Bugs
+
+- [An interrupted cache write could stop startup](Petz-Performance-Bugs-Port-Cache-Stream-Startup)
+
 ## Where start-up time goes
 
 ### The phases of a public start
