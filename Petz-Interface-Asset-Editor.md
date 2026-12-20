@@ -291,6 +291,7 @@ The [desktop tests](https://github.com/PetzReframed/Reframed/blob/main/desktop/t
 - [MCP warning lost its title bar](Petz-Interface-Bugs-Port-Asset-Editor-Warning-Layout)
 - [The Test Pen repeated an old image in the background](Petz-Interface-Bugs-Port-Asset-Editor-Hidden-Frames)
 - [Toys only showed a Case picture in the Test Pen](Petz-Interface-Bugs-Port-Asset-Editor-Toy-Trials)
+- [A seed could stay registered after a Test Pen trial](Petz-Interface-Bugs-Port-Editor-Trial-Seed-Cleanup)
 - [Installed breeds appeared in the MCP catalog](Petz-Interface-Bugs-Port-Mcp-Installed-Breeds)
 
 - [Rotate View enlarged the pet when the window grew](Petz-Interface-Bugs-Port-Asset-Editor-Preview-Scale)
