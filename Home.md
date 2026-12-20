@@ -234,6 +234,7 @@ Commands in these guides run from the root of the repository.
 ### Babyz
 
 - [Playing and testing the Nursery](Babyz)
+- [Build the Babyz house](Babyz-Assets)
 - [Nursery furnishings and interactions](Babyz-Nursery)
 - [Poses and saves](Babyz-Poses-And-Saves)
 - [Action scheduling and autonomous play](Babyz-Autonomous-Play)
