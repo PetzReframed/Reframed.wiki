@@ -307,7 +307,10 @@ This reaches the wet-pet reaction and its `GoalPainted` response. The contact ar
 the same projected frame coverage as drawing, including transparent gaps and
 retreat. Geometry debug shows its **Wave water** bounds and crest. The source
 is retired on room exit or when widescreen ends, clearing pending references.
-The wave does not collect or delete toys. The room's digging, running and rolling
+Each footstep checks the wave under that paw. Exposed sand gets a sand
+print and sound, including in transparent gaps and while waves are off.
+A paw in the wash gets the water effect. The wave does not collect or
+delete toys. The room's digging, running and rolling
 regions, Classic mode and the travel scene retain their existing behavior.
 
 [native-wide-south-seas-water.js](https://github.com/PetzReframed/Reframed/blob/main/web/petz/native-wide-south-seas-water.js)
@@ -621,6 +624,7 @@ Sprite decoding uses the [native Application palette](Petz-Engine-Rendering#nati
 ## Bugs
 
 - [The widescreen ship jittered while leaving South Seas](Petz-World-Bugs-Port-Widescreen-Ship-Departure-Jitter) (port): Widescreen placement interpolated motion already contained in the changing native frames.
+- [Water footprints appeared on dry sand in the wide South Seas room](Petz-World-Bugs-Port-Wide-South-Seas-Water-Steps)
 - [South Seas fell back to Classic when loading its wave](Petz-World-Bugs-Port-Widescreen-South-Seas-Wave-Resource-Fallback) (port): The wave lookup missed the loaded Beach area module.
 - [Beach ambience starts at the old frame](Petz-World-Bugs-Port-Beach-Ambience-Starts-At-Old-Frame) (port): Cloud, plane and restored wave entry positions did not include the widescreen extensions.
 - [Restored Beach ambience kept daytime colours at night](Petz-World-Bugs-Port-Restored-Beach-Daytime-Fixtures-At-Night) (port): Moving clouds, planes and waves did not follow the widescreen backdrop's night and overcast lighting.
