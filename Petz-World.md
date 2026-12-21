@@ -32,7 +32,7 @@ Each playscene has its own props, hosts and activities. These pages describe how
 | [Pets and toys](Petz-World-Toy-Interactions) | What happens between a pet and a toy outside the toy's own class: holes, scratching posts, chew toys, carrying, nosing a toy away, swatting, the sled and toy modules that register behaviours. |
 | [Toy classes in the port](Petz-World-Toys-In-The-Port) | The port's implementation of individual toy classes: bowls, treat boxes, food, mugs, spray bottles, feeding toys, the Auto-Rolling Ball, the Music Box, the garden toys and the plush toys. |
 | [Toy modules](Petz-World-Toys) | A native analysis of the original `.toy` modules: how a module is built, how toys are spawned at run time, garments, the reconstruction order, Cleanup slots, the toy soak and the limits of what was verified. |
-| [Fast weather](Petz-World-Weather) | A port addition and deliberate deviation that shortens the original weather waits. The page gives the original timing and what the option changes. |
+| [Weather Effects](Petz-World-Weather) | Room choices, rare thunderstorms and fog, Wild West sandstorms and how rain and snow particles sleep between showers. |
 
 ## Bugs
 
