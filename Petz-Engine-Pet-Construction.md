@@ -247,14 +247,14 @@ Known XTextures use their native rectangle, zero-origin and stride accessors
 and the actual pixel-lock implementation. Indexed rows are copied forward
 in DWORDs plus tail bytes while destination rows advance backwards.
 
-The indexed fast path deliberately copies the complete source row, not the
-clipped rectangle width. Its source point shifts destination placement rather
-than advancing the source pointer. Overlapping buffers preserve forward-copy
-behavior; out-of-bounds writes fail explicitly, retaining completed writes
-instead of silently clipping them. This native blitter does not unlock its
-destination. Source tiling therefore accumulates nested locks, which the
-existing XMemory destruction/free path drains when the last owner releases
-the image. Tests verify these quirks, exact bottom-up pixels, remapping and
+Direct indexed blits copy the complete source row even for a narrow rectangle.
+When drawing tiles into an XTexture, the last copy on each row is limited
+to the remaining bytes in the destination stride, including its padding.
+The source still advances by a full row. The source point shifts destination
+placement. Overlapping buffers preserve forward-copy behavior. Out-of-bounds
+access still fails explicitly and retains completed writes.
+Source tiling retains a nested lock for each tile. The XMemory destruction
+and free path drains these locks when the last owner releases the image. Tests verify these quirks, exact bottom-up pixels, remapping and
 final cleanup without a host drawing override.
 
 [native-texture-dib.js](https://github.com/PetzReframed/Reframed/blob/main/web/petz/native-texture-dib.js) supplies the direct
@@ -1095,4 +1095,5 @@ invalid bounds or invent a centered point when native division would fail.
 ## Bugs
 
 - [XMemory line reading peeks past an unterminated final line](Petz-Engine-Bugs-Original-Xmemory-Line-Reading-Peeks-Past-The-End) (original game): Reading an unterminated last line looks one byte past the allocation.
+- [Taking patterned clothing from the closet could stop the game](Petz-Engine-Bugs-Port-Partial-Texture-Tiles) (port)
 - [A byte from 128 in a pet's LnZ text stopped the port's parser](Petz-Engine-Bugs-Port-Lnz-Byte-From-128-Stopped-The-Parser) (port): The parser stopped at a byte from 128 in a pet's LnZ text.
