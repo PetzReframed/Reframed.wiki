@@ -422,6 +422,7 @@ Hosted Chromium checks the same backdrop assertion with an authored two-pixel PN
 | [Restoring a baby could discard unsaved practice and clothes](Babyz-Bugs-Port-Restore-After-Full-Storage) | Restore keeps changes the file cannot hold or leaves the visit open for another attempt. |
 | [A two-button release could leave the petting hand active](Babyz-Bugs-Port-Petting-With-Two-Buttons) | Releasing the left button ends a bare stroke even while another button is held. |
 | [The original game ignored the name on a renamed download](Babyz-Bugs-Port-Renamed-Download-Kept-The-Old-Filename) | The Nursery uses the new name for the file and the saved baby. |
+| [Unchecked picture references](Babyz-Bugs-Port-Unchecked-Picture-References) | The house bar, food stains and live drawing now check picture references before using them. |
 | [Restore could erase the spots of a baby with chicken pox](Babyz-Bugs-Port-Restoring-Spots-Without-Slots) | Restoring an active illness without a saved spot list keeps that baby’s browser pattern. |
 | [Babies could enter a room on top of one another](Babyz-Bugs-Port-Group-Arrival-Height) | Play Together uses a separate height for each baby on the way into a room. |
 | [A playmate missed the microphone turning off](Babyz-Bugs-Port-Playmate-Missed-Mute) | A playmate in a crib or entering a room kept reacting to a loud sound after the microphone was muted. |

@@ -192,6 +192,7 @@ This is a display choice for the current visit. Movement, room boundaries and ca
 | [Changing rooms could delay a baby's next skill](Babyz-Bugs-Port-Time-Out-On-Arrival) | Time entering a room counts toward the fifth minute of play. |
 | [A baby sat down again on the way into a room](Babyz-Bugs-Port-Arriving-Pose) | The baby's first stride starts from its previous pose without replaying a sitting transition. |
 | [Babies could enter a room on top of one another](Babyz-Bugs-Port-Group-Arrival-Height) | Play Together uses a separate height for each baby on the way into a room. |
+| [Unchecked picture references](Babyz-Bugs-Port-Unchecked-Picture-References) | The house bar now accepts only the embedded and hosted PNG formats. |
 | [A baby carried away mid-landing stopped playing](Babyz-Bugs-Port-A-Baby-Carried-Away-Mid-Landing-Stopped-Playing) | A baby let go and carried to another room before its landing ended drew no goal there until the player lifted it again. |
 | [Hidden rooms kept animating](Babyz-Bugs-Port-Hidden-Rooms-Kept-Animating) | Toys moved, frames advanced and sound cues fired after the player left a room. |
 | [Bubbles left in another room stopped new bubbles](Babyz-Bugs-Port-Hidden-Room-Bubbles) | On departure the room keeps up to four bubbles, leaving space for new ones in the next room. |

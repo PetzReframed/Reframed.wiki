@@ -509,6 +509,7 @@ With `BABYZ_GAME_DIR` set, the [refrigerator comparison](https://github.com/Petz
 | [Play toys fell through the high chair tray](Babyz-Bugs-Port-High-Chair-Play-Toys) | Bring toys to the Kitchen and leave them on either tray for a seated baby. |
 | [Take snacks to another room](Babyz-Bugs-Port-Snacks-In-The-Chest) | The chest carries the box and jar. Snacks come out where the container is. |
 | [The sink and refrigerator ran slowly](Babyz-Bugs-Port-Slow-Kitchen-Sounds) | The water animation and drip took too long. The refrigerator also waited too long between chances to start. |
+| [Unchecked picture references](Babyz-Bugs-Port-Unchecked-Picture-References) | Food stains now discard image sources outside the two PNG formats used by the game. |
 | [The microwave took too long](Babyz-Bugs-Port-Slow-Microwave) | Heating a meal took over ten seconds. The microwave, food and steam now advance together every 30 ms. |
 | [Dragging a toy out of the food closet selected the room](Babyz-Bugs-Port-Dragging-A-Toy-Out-Of-The-Food-Closet-Selected-The-Room) | The press that took a toy from the food closet also started a selection, so the browser painted its selection color over the room while the hand carried the toy. |
 | [The high chair's tray was drawn under the seated baby](Babyz-Bugs-Port-The-High-Chairs-Tray-Was-Drawn-Under-The-Seated-Baby) | The Kitchen drew the tray below the whole baby, where the original draws it after the seated baby's belly and before the rest of the baby. |

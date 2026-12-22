@@ -828,6 +828,7 @@ Ordinary [game updates](Babyz-Autonomous-Play#update-timing) request a 30 ms int
 | [The hand stayed stiff during a reach](Babyz-Bugs-Port-Reach-Hand-Layer) | The hand can flex while the arm tracks a toy and the baby speaks. |
 | [The stock baby missed landings at a book or instrument](Babyz-Bugs-Port-Hidden-Landing-Point) | The landing point follows the baby even when omitted from the drawing. |
 | [The baby and the 3D toys were drawn without the after-tilt](Babyz-Bugs-Port-The-Baby-And-The-3d-Toys-Were-Drawn-Without-The-After-Tilt) | The pages turned the balls of the baby and the 3D toys without the tilt that the original gives every ball model by its turn. |
+| [Unchecked picture references](Babyz-Bugs-Port-Unchecked-Picture-References) | Live drawing now uses local frame names and numeric ball references for foreground layers. |
 | [The baby's face never moved](Babyz-Bugs-Port-The-Babys-Face-Never-Moved) | A baby drawn in the browser kept the mouth and the brows of its action's frames, so its mouth never opened for food and its chews and its voice moved nothing. |
 | [The baby and the dolls were drawn without their outline](Babyz-Bugs-Port-The-Baby-And-The-Dolls-Were-Drawn-Without-Their-Outline) | The pages drew the baby and the dolls without the outline of one pixel that the original puts around their whole shape. |
 | [A plain adoption stopped the renderer](Babyz-Bugs-Port-Empty-Adoption-Seed) | Selecting a stock look without entering a code left the previous baby's colors on screen. |
