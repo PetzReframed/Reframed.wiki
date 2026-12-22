@@ -1,0 +1,7 @@
+# A baby’s Rattle kept its pickup angle
+
+The [Rattle](Babyz-Toys#the-rattle) followed a baby’s hand but kept the angle it had when picked up. A player could make it swing sideways, but lifting and lowering it produced no swing in depth.
+
+The [baby’s update](https://github.com/PetzReframed/Reframed/blob/main/web/babyz/entry-playback.mjs) takes three angles from the wrist pose and keeps the grip at the attachment point. The [toy controller](https://github.com/PetzReframed/Reframed/blob/main/web/babyz/intercom.mjs) also uses the original vertical swing when the player holds the Rattle. Both use the [live model](https://github.com/PetzReframed/Reframed/blob/main/web/babyz/live-models.mjs). On release, the loose Rattle keeps the last roll. Its loose frames still have no other rotation.
+
+The [hand checks](https://github.com/PetzReframed/Reframed/blob/main/tests/babyz/rattle.test.mjs) exercise both holders. The original comparisons check [the wrist mapping](https://github.com/PetzReframed/Reframed/blob/main/tests/babyz/test_installed_event_search.py), [the swing divisor](https://github.com/PetzReframed/Reframed/blob/main/tests/babyz/test_installed_toys.py) and [the pixels and grip](https://github.com/PetzReframed/Reframed/blob/main/tests/babyz/test_installed_doll_drawing.py) in the resting and upright poses. These checks do not compare a moving hand against a recording of the original game.
