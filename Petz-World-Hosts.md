@@ -113,7 +113,7 @@ that body and its `KillHostCharacter` (`100028e0`) are referenced by nothing:
 the castle's root table ends at `+134` (its `+138` word is the next table's
 locator). So the Fantasy Castle never makes a host. The Back Yard does, with the
 castle's arguments (see [The Back Yard](Petz-World-Back-Yard-And-Asian-Temple#the-back-yard) and
-[quirks](Petz-Original-Game-Quirks#the-back-yard-asks-for-the-fantasy-castle-hosts)). The Beach,
+[quirks](Petz-Original-Game-Quirks-World-And-Interface#the-back-yard-asks-for-the-fantasy-castle-hosts)). The Beach,
 Haunted Mansion and Salon tables also end at `+134`: no hosts there.
 
 **The Back Yard's castle host.** `CreateHostCharacter` picks the Pig
@@ -243,7 +243,7 @@ Arabia's is 5% in the port, see the Arabia gift fix in
 [bug fixes](Petz-World-Bugs-Original-Arabia-Host-Almost-Never-Brings-A-Gift)).
 Without a gift such a host is gone about three seconds after it enters: this
 is the host that leaves soon after arriving
-([quirks](Petz-Original-Game-Quirks#some-hosts-only-walk-through)). A host given no such goal
+([quirks](Petz-Original-Game-Quirks-World-And-Interface#some-hosts-only-walk-through)). A host given no such goal
 stays until the room is left or it is dropped by the Door (a host starts with
 no neglect: its biorhythm 7 stayed 0 for 900 updates in every room, against a
 runaway limit `+1c` of 30 to 68). A walk out can stop short: in the host

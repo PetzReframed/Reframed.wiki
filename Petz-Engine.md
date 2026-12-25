@@ -71,3 +71,5 @@ For defects across all Petz 5 systems, see the [original-game bug index](Petz-Or
 | [Taking patterned clothing from the closet could stop the game](Petz-Engine-Bugs-Port-Partial-Texture-Tiles) | The last repeat of a pattern could extend past the texture row. |
 | [Worn clothes lost transparency after a palette change](Petz-Engine-Bugs-Port-Worn-Palette-Transparency) | Colour 253 became opaque on worn parts that used a different colour table. |
 | [A colour outside the colour table stopped the game](Petz-Engine-Bugs-Port-A-Colour-Outside-The-Colour-Table-Stopped-The-Game) | A colour outside 0 to 255 threw where the original reads the bytes beside its colour table. |
+| [A pet that failed to load could stop startup](Petz-Engine-Bugs-Port-Failed-Breed-Admission) | Roster admission tried to delete a partially constructed actor when a saved pet failed to initialise. |
+| [Markings and whiskers could change in a pet preview](Petz-Engine-Bugs-Port-Preview-Markings-And-Whiskers) | A pet preview could lose markings, recolour whiskers or fail to load on coats with saved changes. |

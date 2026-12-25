@@ -2,7 +2,7 @@
 
 [Documentation](Home) | [Interface](Petz-Interface)
 
-File > Import From is the original's import of pets from earlier Petz games, which the port runs from the Local Files window that both games share ([File > File Manager](Interface-Local-Files)). This page describes the command and the port of ImportAnyPetz.
+File > Import From is the original's import of pets from earlier Petz games, which the port runs from the Local Files window shared across the games ([File > File Manager](Interface-Local-Files)). This page describes the command and the port of ImportAnyPetz.
 
 **The submenu is in Local Files.** The original's Import From (Dogz 1.0...,
 Catz 1.0..., Petz II..., Petz 3...) and the port's Petz 4... and Petz 5... rows
@@ -67,3 +67,7 @@ Found" asks "Would you like to try searching yourself?" with only an OK button;
 an unknown breed reports "missing breed file"; `4c46e0` leaves the source file
 open on its read-error paths; Petz 4-only textures are silently ignored.
 Application UI bundle v16 adds dialogs 168, 169, 171, 178, 189 and 192.
+
+## Bugs
+
+- [Import From > Petz II crashes when a file cannot be opened](Petz-Interface-Bugs-Original-Import-From-Petz-Ii-Crashes-On-A-File-It-Cannot-Open) (original game): The Petz II importer reads through a null file when a file cannot be opened.

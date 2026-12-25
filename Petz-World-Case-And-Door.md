@@ -133,7 +133,6 @@ Case interaction.
 - [Custom Case colors obscure pet icons](Petz-World-Bugs-Port-Custom-Case-Colors-Obscure-Pet-Icons)
 - [Pet paging arrows stay blue on a custom Case background](Petz-World-Bugs-Port-Case-Paging-Arrow-Colors)
 - [Case buttons overlap the custom skin frame](Petz-World-Bugs-Port-Case-Buttons-Overlap-Custom-Skin-Frame)
-
 - [The Case takes a Hermit Crab it cannot show, and the game crashes](Petz-World-Bugs-Original-Case-Takes-A-Hermit-Crab-And-Crashes) (original game): The Case accepts a Hermit Crab it cannot show, and pressing its row crashes the game.
 - [Carrying Case destruction loses downloaded thumbnails](Petz-World-Bugs-Original-Case-Destruction-Loses-Its-Thumbnails) (original game): The Case's destructor frees the thumbnail array but not the thumbnails.
 - [A pet in front of the suitcase stops the slider drag](Petz-World-Bugs-Original-Pet-In-Front-Of-The-Case-Stops-The-Slider-Drag) (original game): A pet in front of the Case claims the click and ends a slider drag.

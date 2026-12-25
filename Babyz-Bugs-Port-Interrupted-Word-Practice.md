@@ -6,7 +6,7 @@ A baby could stop answering **No**, repeating a word or [practicing with a toy](
 
 The original clears byte `+0x15f` when it creates a goal (`0x5aa29f`). The first execution sets this byte for a drop (`0x544468`), a reply to **No** (`0x54cb52`), word repetition (`0x54cbef`), a slide (`0x54d80b`) and a teaching conversation (`0x54f0be`). [Entry playback](https://github.com/PetzReframed/Reframed/blob/main/web/babyz/entry-playback.mjs) had checked a shorter list of activities.
 
-Both the [diaper goal](Babyz-Autonomous-Play#poop-on-the-pages) and a [new request](Babyz-Autonomous-Play#asking-for-the-player-or-looking-for-a-toy) test this byte and return zero weight while it is set (`0x54bbc9`, `0x550ace`). Otherwise either can take priority 99, enough to replace the reply. A playmate's [invitation to answer a gift](Babyz-Autonomous-Play#bringing-a-toy-to-a-playmate) also checks the byte (`0x531aa5`).
+Both the [diaper goal](Babyz-Autonomous-Play#poop-on-the-pages) and a [new request](Babyz-Locomotion#asking-for-the-player-or-looking-for-a-toy) test this byte and return zero weight while it is set (`0x54bbc9`, `0x550ace`). Otherwise either can take priority 99, enough to replace the reply. A playmate's [invitation to answer a gift](Babyz-Autonomous-Play#bringing-a-toy-to-a-playmate) also checks the byte (`0x531aa5`).
 
 The diaper countdown continues. A later search can choose the overdue activity. The player can still pick up the baby and can give feedback during a lesson.
 

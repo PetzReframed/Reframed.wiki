@@ -7,7 +7,7 @@ These guides cover playing, hosting, and developing Reframed. The game notes cov
 - To run the games on your computer, start with [local setup](Setup-Assets-And-Running). For a public server, use the [Docker guide](Setup-Docker).
 - For questions about an animal, baby, toy, or room, browse the [Petz Reframed](Petz), [Oddballz](Oddballz), or [Babyz](Babyz) notes.
 - For saves, pictures, and other features the games share, see the [interface guides](Interface).
-- If you're investigating an original Petz behavior, check the [known quirks](Petz-Original-Game-Quirks) and [original-game bugs](Petz-Original-Game#bugs-of-the-original-game).
+- If you're investigating an original Petz behavior, check the [known quirks](Petz-Original-Game-Quirks), [rooms and interface quirks](Petz-Original-Game-Quirks-World-And-Interface), and [original-game bugs](Petz-Original-Game#bugs-of-the-original-game).
 - Contributors can start with the [architecture overview](Project-Architecture), [testing guide](Testing), and [roadmap](https://github.com/orgs/PetzReframed/projects/1).
 
 Commands in these guides run from the root of the repository.
@@ -71,6 +71,7 @@ Commands in these guides run from the root of the repository.
 - [The Back Yard and AsianTemple](Petz-World-Back-Yard-And-Asian-Temple)
 - [The Beach and South Seas](Petz-World-Beach-And-South-Seas)
 - [The Case and the Door](Petz-World-Case-And-Door)
+- [Extended rooms](Petz-World-Extended-Rooms)
 - [Fantasy Castle and the Haunted Mansion](Petz-World-Fantasy-Castle-And-Haunted-Mansion)
 - [Scene host characters](Petz-World-Hosts)
 - [The Kitchen and the Family Room](Petz-World-Kitchen)
@@ -79,8 +80,7 @@ Commands in these guides run from the root of the repository.
 - [The Playpen](Petz-World-Playpen)
 - [The playscene Editor and custom playscenes](Petz-World-Playscene-Editor)
 - [Room contents and spawn inventory](Petz-World-Room-Contents)
-- [Restored rooms: the earlier game's rooms against Petz 5's](Petz-World-Restored-Rooms)
-- [Extended rooms](Petz-World-Extended-Rooms)
+- [Restored rooms](Petz-World-Restored-Rooms)
 - [Rooms in general](Petz-World-Rooms)
 - [The Salon and the clothes closet](Petz-World-Salon-And-Clothes-Closet)
 - [Scene travel (Go To)](Petz-World-Scene-Travel)
@@ -93,7 +93,7 @@ Commands in these guides run from the root of the repository.
 - [Pets and toys](Petz-World-Toy-Interactions)
 - [Toy classes in the port](Petz-World-Toys-In-The-Port)
 - [Toy modules](Petz-World-Toys)
-- [Fast weather](Petz-World-Weather)
+- [Weather Effects](Petz-World-Weather)
 - [Bugs](Petz-World#bugs)
 
 #### [Formats](Petz-Formats)
@@ -102,7 +102,7 @@ Commands in these guides run from the root of the repository.
 
 #### [Interface](Petz-Interface)
 
-- [AI Asset Editor and the Test Pen](Petz-Interface-Asset-Editor)
+- [AI Asset Editor](Petz-Interface-Asset-Editor)
 - [Browser storage design](Petz-Interface-Browser-Storage-Design)
 - [Browser pet storage](Petz-Interface-File-Storage)
 - [The Help menu and Petz Profile](Petz-Interface-Help-And-Profile)
@@ -124,6 +124,8 @@ Commands in these guides run from the root of the repository.
 #### [Performance](Petz-Performance)
 
 - [Ballz drawing cost](Petz-Performance-Ballz-Drawing)
+- [Crowded-room update-cost experiments](Petz-Performance-Crowded-Room-Experiments)
+- [Helper-thread pet drawing](Petz-Performance-Helper-Thread-Drawing)
 - [Memory](Petz-Performance-Memory)
 - [Native record access](Petz-Performance-Native-Records)
 - [Simulation rate and smooth presentation](Petz-Performance-Presentation)
@@ -142,6 +144,7 @@ Commands in these guides run from the root of the repository.
 
 - [PetzA feature review](Petz-Original-Game-Petza-Features)
 - [Petz 5 quirks and hidden interactions](Petz-Original-Game-Quirks)
+- [Petz 5 quirks: rooms, interface and mini-games](Petz-Original-Game-Quirks-World-And-Interface)
 
 #### [Testing](Petz-Testing)
 
@@ -187,7 +190,8 @@ Commands in these guides run from the root of the repository.
 
 - [Oddballz: scope and assets](Oddballz-Scope-And-Assets)
 - [Oddballz: formats and the bundle](Oddballz-Formats-And-Bundle)
-- [Oddballz: the page and what it stores](Oddballz-Page-And-Storage)
+- [Oddballz: the page and dialogs](Oddballz-Page-And-Dialogs)
+- [Oddballz: storage, backups and File Manager](Oddballz-Storage)
 - [Oddballz: the playpen and the creature](Oddballz-Playpen-And-Creature-Drawing)
 - [Oddballz: hatching, hands and behaviour](Oddballz-Creature-Behaviour)
 - [Oddballz: the camera and the Pop Box](Oddballz-Camera-And-Pop-Box)
@@ -204,7 +208,38 @@ Commands in these guides run from the root of the repository.
 - [Oddballz: several creatures checks](Oddballz-Testing-Several-Creatures)
 - [Oddballz: tests](Oddballz-Testing-Tests)
 
-### Shared by both games
+### Babyz
+
+#### [Babyz Reframed](Babyz)
+
+- [Build the Babyz house](Babyz-Assets)
+- [Action scheduling and autonomous play](Babyz-Autonomous-Play)
+- [Clothing](Babyz-Clothing)
+- [The dolls' models](Babyz-Doll-Models)
+- [Feeding: high chairs, bottles, spoons and care fields](Babyz-Feeding)
+- [Illness and the chicken pox](Babyz-Illness)
+- [Kitchen furniture, food storage and high chairs](Babyz-Kitchen)
+- [The baby drawn live](Babyz-Live-Drawing)
+- [Locomotion, sitting, climbing and door travel](Babyz-Locomotion)
+- [Nursery furnishings and interactions](Babyz-Nursery)
+- [Photos and the Baby Book](Babyz-Photos-And-Baby-Book)
+- [Poses and saves](Babyz-Poses-And-Saves)
+- [Prepared Babyz pages and bundled media](Babyz-Prepared-Pages)
+- [Room contents, closets and interaction points](Babyz-Rooms)
+- [Save layout and `.baby` file fields](Babyz-Save-Layout)
+- [Sleep and the Nursery's crib](Babyz-Sleep)
+- [Songs and the Record Player](Babyz-Songs)
+- [Browser storage, Back Up and Restore](Babyz-Storage)
+- [Toys: the hand, the offer and the baby's play](Babyz-Toys)
+- [Travel between the rooms](Babyz-Travel)
+- [Voice recognition and the ViaVoice controls](Babyz-Voice-Recognition)
+- [Bugs](Babyz#bugs)
+
+#### [Testing](Babyz-Testing)
+
+- [Authored browser checks](Babyz-Testing-Authored-Browser-Checks)
+
+### Shared across games
 
 #### [Interface](Interface)
 
@@ -228,32 +263,11 @@ Commands in these guides run from the root of the repository.
 - [Test environment](Testing-Environment)
 - [Backup and restore checks](Testing-Backup-And-Restore)
 - [Crash and bug report checks](Testing-Crash-And-Bug-Reports)
+- [Fixture migration](Testing-Fixture-Migration)
+- [Game chooser checks](Testing-Game-Chooser)
 - [Local Files checks](Testing-Local-Files)
 - [Localization checks](Testing-Localization)
 - [Picture and converted format checks](Testing-Pictures-And-Converted-Formats)
-
-### Babyz
-
-- [Playing and testing the Nursery](Babyz)
-- [Build the Babyz house](Babyz-Assets)
-- [Nursery furnishings and interactions](Babyz-Nursery)
-- [Poses and saves](Babyz-Poses-And-Saves)
-- [Action scheduling and autonomous play](Babyz-Autonomous-Play)
-- [Room contents, closets and interaction points](Babyz-Rooms)
-- [Kitchen furniture, food storage and high chairs](Babyz-Kitchen)
-- [Travel between the rooms](Babyz-Travel)
-- [Feeding: high chairs, bottles, spoons and care fields](Babyz-Feeding)
-- [Sleep and the Nursery's crib](Babyz-Sleep)
-- [Illness and the chicken pox](Babyz-Illness)
-- [Toys: the hand, the offer and the baby's play](Babyz-Toys)
-- [The dolls' models](Babyz-Doll-Models)
-- [The baby drawn live](Babyz-Live-Drawing)
-- [Browser storage, Back Up and Restore](Babyz-Storage)
-- [Voice recognition and the ViaVoice controls](Babyz-Voice-Recognition)
-- [Photos and the Baby Book](Babyz-Photos-And-Baby-Book)
-- [Songs and the Record Player](Babyz-Songs)
-- [Clothing](Babyz-Clothing)
-- [Bugs](Babyz#bugs)
 
 ### Project-wide
 
@@ -269,10 +283,12 @@ Commands in these guides run from the root of the repository.
 - [Running the game and managing assets](Setup-Assets-And-Running)
 - [Environment names for local set-up](Setup-Environment)
 - [Deployment settings](Setup-Deployment-Settings)
+- [Deployment menus and routes](Setup-Deployment-Menus-And-Routes)
 - [Docker deployment](Setup-Docker)
 - [Game builds and Mods validation](Setup-Ci)
 - [Browser dependencies](Setup-Browser-Dependencies)
 - [The GitHub wiki](Setup-Wiki)
+- [Bugs](Setup#bugs)
 
 #### [Research](Research)
 

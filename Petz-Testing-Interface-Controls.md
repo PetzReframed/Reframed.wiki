@@ -789,9 +789,3 @@ It checks four rectangle edges, live member updates, rejection of a forged
 module hash and balanced scratch storage. The native getter was checked against
 the local original module and executable; no full-game or hosted build result
 is asserted for these fixes.
-
-## Bugs
-
-- [A window resize after a sound's mixer was deleted stopped the game](Petz-Engine-Bugs-Port-Resize-After-A-Mixer-Was-Deleted-Stopped-The-Game) (port): XSoundPauseAll dereferenced a stale mixer word.
-- [Part of the Case panel was drawn outside its sliding layer](Petz-Performance-Bugs-Port-Case-Panel-Drawn-Outside-Its-Sliding-Layer) (port): Motion capture clipped without the native surface origin.
-- [The port's Case buttons were drawn over toys and pets in front of the Case](Petz-Interface-Bugs-Port-Case-Buttons-Drawn-Over-Toys-And-Pets) (port): The magnifier and the gear were page elements over the whole game picture.

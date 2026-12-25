@@ -2,7 +2,7 @@
 
 [Documentation](Home) | [Babyz](Babyz) | [Bugs](Babyz#bugs)
 
-In [the original game](Babyz-Autonomous-Play#the-development-stages), the baby gets a minute of play every 840 shell updates. The fifth minute can advance a skill. `BabySprite::RunUpdate` counts that minute at `0x587553` before it checks whether the baby is still hidden on arrival at `0x587c38`.
+In [the original game](Babyz-Locomotion#the-development-stages), the baby gets a minute of play every 840 shell updates. The fifth minute can advance a skill. `BabySprite::RunUpdate` counts that minute at `0x587553` before it checks whether the baby is still hidden on arrival at `0x587c38`.
 
 The [house](https://github.com/PetzReframed/Reframed/blob/main/web/babyz/entry-playback.mjs) used to wait for the entrance animation to start. It now checks the minute during the arrival delay, too. A baby left in a crib in another room still misses any minute that passes there. Its crib clock keeps the next minute aligned when the player returns.
 

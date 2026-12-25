@@ -1040,10 +1040,3 @@ this is not an Application teardown check.
   OK button; the check closing it by its X has not been run. Unit coverage:
   `browser-general-options-extension.test.mjs` and the reset case in
   `browser-game-reset.test.mjs`.
-
-## Bugs
-
-- [A mother changing area with her newborn stopped the game](Petz-Pets-Bugs-Port-Mother-Changing-Area-With-Her-Newborn-Stopped-The-Game) (port): CarryBaby's attachment slots and the carry goal were not routed.
-- [A cat catching the Mouse while pouncing stopped the game](Petz-Pets-Bugs-Port-Cat-Catching-The-Mouse-While-Pouncing-Stopped-The-Game) (port): The bounce-dock router lacked the Mouse table.
-- [Drawing a caught Mouse stopped the game](Petz-Pets-Bugs-Port-Drawing-A-Caught-Mouse-Stopped-The-Game) (port): The +70 drawing router lacked the Mouse table.
-- [A pet carrying the Haunted Box stopped the game](Petz-World-Bugs-Port-Carrying-The-Haunted-Box-Stopped-The-Game) (port): Held-sprite drawing and tugging accepted only listed kinds.

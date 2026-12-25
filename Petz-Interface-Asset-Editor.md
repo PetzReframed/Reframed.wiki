@@ -318,7 +318,7 @@ The [desktop tests](https://github.com/PetzReframed/Reframed/blob/main/desktop/t
 - [Toys only showed a Case picture in the Test Pen](Petz-Interface-Bugs-Port-Asset-Editor-Toy-Trials)
 - [A seed could stay registered after a Test Pen trial](Petz-Interface-Bugs-Port-Editor-Trial-Seed-Cleanup)
 - [Installed breeds appeared in the MCP catalog](Petz-Interface-Bugs-Port-Mcp-Installed-Breeds)
-
+- [File Manager changed size in the Editor folder](Petz-Interface-Bugs-Port-Editor-Folder-Window-Size)
 - [Rotate View enlarged the pet when the window grew](Petz-Interface-Bugs-Port-Asset-Editor-Preview-Scale)
 - [A saved eyelid color masked a new coat during blinks](Petz-Interface-Bugs-Port-Asset-Editor-Eyelids)
 - [The Test Pen started at the saved age after selecting Child or Adult](Petz-Interface-Bugs-Port-Editor-Trial-Age)

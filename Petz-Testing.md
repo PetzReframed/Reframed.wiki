@@ -2,7 +2,7 @@
 
 [Documentation](Home) | [Petz 5](Petz)
 
-Find the tests for a Petz 5 feature, what they exercised and where their coverage ends. The [testing guide](Testing) describes the environment and the checks shared with Oddballz.
+Find the tests for a Petz 5 feature, what they exercised and where their coverage ends. The [testing guide](Testing) describes the environment and the checks shared across games.
 
 | Page | Contents |
 | --- | --- |

@@ -1,6 +1,6 @@
 # A hatchling could overlook a loose Grub
 
-[Oddballz bugs](Oddballz#bugs)
+[Documentation](Home) | [Oddballz](Oddballz) | [Bugs](Oddballz#bugs)
 
 After an Oddball reacts to a loose Grub, the food poll skips further reactions while the word at Cat offset `+917f` is set. The playpen reuses the Cat when the next egg hatches. Its initializer carried this word over, so an emerging creature could pass over the Grub until a later activity change cleared it.
 

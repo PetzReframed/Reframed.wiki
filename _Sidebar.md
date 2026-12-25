@@ -17,7 +17,12 @@
 - [Oddballz](Oddballz)
   - [Testing](Oddballz-Testing)
 
-**Shared by both games, and project-wide**
+**Babyz**
+
+- [Babyz Reframed](Babyz)
+  - [Testing](Babyz-Testing)
+
+**Shared across games, and project-wide**
 
 - [Interface](Interface)
 - [Formats](Formats)
@@ -25,4 +30,3 @@
 - [Project](Project)
 - [Set-up and deployment](Setup)
 - [Research](Research)
-- [Babyz Nursery](Babyz)

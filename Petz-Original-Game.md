@@ -7,7 +7,8 @@ Which quirks of the original Petz 5 does Reframed preserve? The notes cover thos
 | Page | Contents |
 | --- | --- |
 | [PetzA feature review](Petz-Original-Game-Petza-Features) | A review of PetzA's features from static evidence, overlaps with the port and candidates. |
-| [Petz 5 quirks and hidden interactions](Petz-Original-Game-Quirks) | Surprising behaviour of the original found by reading its code: hidden breeds, breeding rules, dead code and odd details. |
+| [Petz 5 quirks and hidden interactions](Petz-Original-Game-Quirks) | Surprising behaviour of the original found by reading its code: hidden breeds, adoption, family, everyday behaviour, petting, spraying, carrying and trick training. |
+| [Petz 5 quirks: rooms, interface and mini-games](Petz-Original-Game-Quirks-World-And-Interface) | Surprising behaviour of the original across rooms, scene travel, the garden, General Options, Cleanup, the Help menu, the Salon, adopted files, photos, voice commands and mini-games. |
 
 ## Bugs of the original game
 
@@ -41,6 +42,7 @@ with its own source evidence and regression limits.
 | [An endless pickup retry writes past a layered script buffer](Petz-Engine-Bugs-Original-Pickup-Retry-Overruns-A-Layered-Script-Buffer) | An endless pickup retry fills a layered script stack and writes past it. |
 | [A saved age or fatness outside 0 to 100 shapes the pet without a limit](Petz-Engine-Bugs-Original-Age-Or-Fatness-Outside-0-To-100-Shapes-The-Pet) | An edited age or fatness outside 0 to 100 shapes the pet without a limit. |
 | [A history sample in the future blocks that tag](Petz-Engine-Bugs-Original-Future-History-Sample-Blocks-Its-Tag) | A history sample moved past the clock blocks new samples of its tag. |
+| [Missing adult cat sounds](Petz-Engine-Bugs-Original-Missing-Cat-Sounds) | Five breeds name missing or unreachable recordings. The port corrects the names, uses matching calls or looks up the named breed. |
 | [Two dog breeds' sound lists name sounds that cannot be found](Petz-Engine-Bugs-Original-Sound-List-Rows-Name-Sounds-That-Cannot-Be-Found) | Seven rows of the Dachshund's and the Jack Russell's sound lists are silent in the original. Reframed corrects their names. |
 
 ### Interface
@@ -62,10 +64,9 @@ with its own source evidence and regression limits.
 
 ### Pets
 
-- [Stock cat coats use inconsistent texture and inheritance definitions](Petz-Pets-Bugs-Original-Stock-Cat-Coat-Definitions)
-
 | Bug | Summary |
 | --- | --- |
+| [Stock cat coats use inconsistent texture and inheritance definitions](Petz-Pets-Bugs-Original-Stock-Cat-Coat-Definitions) | Some original cat breeds have coat definitions that disagree with their visible markings or inheritance roles. |
 | [Releasing a pet shifts its body before choosing the landing](Petz-Pets-Bugs-Original-Release-Shifts-The-Body-Before-The-Landing) | State9's release branch skips the scruff alignment, so a released pet can take a longer landing. |
 | [Grounded releases can select an airborne landing sequence](Petz-Pets-Bugs-Original-Grounded-Release-Selects-An-Airborne-Landing) | State10 measures nearness to the ground from the screen bottom, not from the floor. |
 | [Manually edited odd eyes lose their pair during inheritance](Petz-Pets-Bugs-Original-Odd-Eyes-Lose-Their-Pair-In-Inheritance) | Inheritance copies one iris colour to both eyes, so edited odd eyes are not inherited as a pair. |

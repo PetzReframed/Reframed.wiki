@@ -2,7 +2,7 @@
 
 [Documentation](Home) | [Petz 5](Petz)
 
-Petz 5 stores individual pets in `.pet` files and breeds in `.dog` and `.cat` files. For assets used by both Petz 5 and Oddballz, see [shared formats](Formats).
+Petz 5 stores individual pets in `.pet` files and breeds in `.dog` and `.cat` files. For assets and converted formats shared across games, see [shared formats](Formats).
 
 | Page | Contents |
 | --- | --- |

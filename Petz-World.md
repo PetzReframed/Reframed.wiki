@@ -19,7 +19,7 @@ Each playscene has its own props, hosts and activities. These pages describe how
 | [The Playpen](Petz-World-Playpen) | Petz 4's empty room, brought back: its Go To row, its wallpapers, the Playpen Wallpaper group of General Options, the classic scroll bar and a stage the size of the page. |
 | [The playscene Editor and custom playscenes](Petz-World-Playscene-Editor) | The original Editor as the port runs it: describing and saving a playscene, opening and leaving it, its objects, bitmaps and sounds, and playing in a custom playscene. |
 | [Room contents and spawn inventory](Petz-World-Room-Contents) | What the original room code constructs in each room and what the port has checked. |
-| [Restored rooms](Petz-World-Restored-Rooms) | The earlier game's rooms against Petz 5's, routine by routine: what is identical, what changed, the room data and prop art, and the profile each room needs; the earlier closets, Go To menu and transition scenes. |
+| [Restored rooms](Petz-World-Restored-Rooms) | The earlier game's rooms against Petz 5's, routine by routine: what is identical, what changed, the room data and prop art, and the profile each room needs, along with the earlier closets, Go To menu and transition scenes. |
 | [Rooms in general](Petz-World-Rooms) | What every room answers to the engine, footprints, and small room-wide matters that do not belong to one room. |
 | [The Salon and the clothes closet](Petz-World-Salon-And-Clothes-Closet) | The Salon room, its tools and shower, and the clothes closet: its list, wheel, search and how garments are put on a pet. |
 | [Scene travel (Go To)](Petz-World-Scene-Travel) | How the game leaves one room and enters another: the Go To command, the teardown and construction order and the port's handling of room modules. |
@@ -35,14 +35,6 @@ Each playscene has its own props, hosts and activities. These pages describe how
 | [Weather Effects](Petz-World-Weather) | Room choices, rare thunderstorms and fog, Wild West sandstorms and how rain and snow particles sleep between showers. |
 
 ## Bugs
-
-- [Circus machine background patches](Petz-World-Bugs-Port-Circus-Machine-Background-Patches): Pump and dial frames carried old tent and floor pixels over the wider room painting.
-
-- [Saved Desktop scene stopped startup](Petz-World-Bugs-Port-Saved-Desktop-Scene-Stopped-Startup): Restore through Desktop entry when supported, or reopen the Family Room in the browser.
-
-- [A pet playing with a plush toy stops the game](Petz-World-Bugs-Port-Plush-Pet-Action-Routing): Missing cat and dog action routes in plush behavior.
-
-- [Wild West weather selector rejected sandstorms](Petz-World-Bugs-Port-Wild-West-Weather-Selector)
 
 For defects across all Petz 5 systems, see the [original-game bug index](Petz-Original-Game#bugs-of-the-original-game).
 
@@ -117,60 +109,6 @@ For defects across all Petz 5 systems, see the [original-game bug index](Petz-Or
 
 ### Port
 
-- [Hidden lair anchors fell inside widescreen rooms](Petz-World-Bugs-Port-Widescreen-Hidden-Lairs)
-- [Activity regions stayed inside the original room](Petz-World-Bugs-Port-Extended-Room-Activity-Regions-Stayed-Small)
-- [Pets walked out of view in cropped widescreen rooms](Petz-World-Bugs-Port-Widescreen-Pets-Walked-Out-Of-View)
-- [Items fell from widescreen ledges after room travel](Petz-World-Bugs-Port-Widescreen-Ledge-Items-Fell-After-Travel)
-- [Visible joins in the wide Nursery](Petz-World-Bugs-Port-Wide-Nursery-Visible-Joins)
-- [The widescreen Nursery kept the Classic running area](Petz-World-Bugs-Port-Wide-Nursery-Running-Zone)
-- [The widescreen Beach's left floor began at the umbrella's foot](Petz-World-Bugs-Port-Widescreen-Beach-Left-Floor)
-- [The floor ran up the walls in the widescreen Arabia room's added sides](Petz-World-Bugs-Port-Widescreen-Arabia-Wall-Floor)
-- [The dishwasher's top was not a ledge in the widescreen restored Kitchen](Petz-World-Bugs-Port-Widescreen-Kitchen-Dishwasher-Top-No-Ledge)
-- [Ants disappeared when their entry target was picked up](Petz-World-Bugs-Port-Back-Yard-Ants-Disappear-During-Entry)
-- [Loading the Back Yard ant model stopped the game](Petz-World-Bugs-Port-Back-Yard-Ant-Loading-Task)
-- [Long toy animations could stop playback](Petz-World-Bugs-Port-Imported-Toy-Animation-Queue)
-- [Taking a toy from the Toy Closet stopped the game](Petz-World-Bugs-Port-Toy-Closet-Pickup-Stops-Runtime)
-- [Mixed lighting during widescreen room changes](Petz-World-Bugs-Port-Widescreen-Room-Transitions)
-- [Texture bands around widescreen room frames](Petz-World-Bugs-Port-Widescreen-Texture-Bands)
-- [Darker carpet edges outlined the old frame in the widescreen Toy Closet](Petz-World-Bugs-Port-Widescreen-Toy-Closet-Frame-Outline)
-- [A brighter last row and first lawn column outlined the old frame in the widescreen Back Yard](Petz-World-Bugs-Port-Widescreen-Back-Yard-Frame-Outline)
-- [The widescreen Back Yard's fence dropped at the old right edge](Petz-World-Bugs-Port-Widescreen-Back-Yard-Fence-Step)
-- [The widescreen Back Yard's posts and gap lines ran in steps](Petz-World-Bugs-Port-Widescreen-Back-Yard-Stepped-Fence-Lines)
-- [The far tree and the cut leaves ended in pasted shapes at the widescreen Back Yard's old right edge](Petz-World-Bugs-Port-Widescreen-Back-Yard-Right-Edge-Ends)
-- [Sky showed between trees and picket tops in the widescreen Back Yard](Petz-World-Bugs-Port-Widescreen-Back-Yard-Sky-Behind-Picket-Tops)
-- [The first picket stepped at the widescreen Back Yard's old left edge](Petz-World-Bugs-Port-Widescreen-Back-Yard-First-Picket-Step)
-- [The big tree's crown changed tone at the widescreen Back Yard's old left edge](Petz-World-Bugs-Port-Widescreen-Back-Yard-Crown-Tone)
-- [The widescreen Back Yard's right wing repeated one picket top](Petz-World-Bugs-Port-Widescreen-Back-Yard-Repeated-Picket-Top)
-- [The picket tops' outline had gaps in the widescreen Back Yard's wings](Petz-World-Bugs-Port-Widescreen-Back-Yard-Picket-Top-Outlines)
-- [A greyer last column outlined the old frame in the widescreen restored Kitchen](Petz-World-Bugs-Port-Widescreen-Kitchen-Frame-Outline)
-- [The open fridge door ended at the old left edge in the widescreen restored Kitchen](Petz-World-Bugs-Port-Widescreen-Kitchen-Fridge-Door-Cut)
-- [The open fridge kept its daytime colours at night in the widescreen restored Kitchen](Petz-World-Bugs-Port-Widescreen-Kitchen-Fridge-Daylight-At-Night)
-- [The open fridge door rose above the cabinet in the widescreen restored Kitchen](Petz-World-Bugs-Port-Widescreen-Kitchen-Fridge-Top-Profile)
-- [Small corner joins in the widescreen restored Kitchen fridge](Petz-World-Bugs-Port-Widescreen-Kitchen-Fridge-Corner-Joins)
-- [Daytime patches around the nighttime Kitchen taps](Petz-World-Bugs-Port-Widescreen-Kitchen-Moving-Fixture-Lighting)
-- [Detached pixels beside the restored Kitchen's open tap handles](Petz-World-Bugs-Port-Restored-Kitchen-Tap-Handle-Specks)
-- [A darker strip of the last column marked the old right edge in the widescreen Beach](Petz-World-Bugs-Port-Widescreen-Beach-Frame-Outline)
-- [A darker first column outlined the old frame in the widescreen restored Gypsy Circus](Petz-World-Bugs-Port-Widescreen-Circus-Frame-Outline)
-- [Seams and repeated buildings in the widescreen Circus interior](Petz-World-Bugs-Port-Widescreen-Circus-Interior-Artwork)
-- [The widescreen Gypsy Circus travel scene's sky was streaked and stepped at the old edges](Petz-World-Bugs-Port-Widescreen-Circus-Travel-Scene-Sky)
-- [A band below the old frame in the widescreen Gypsy Circus travel scene](Petz-World-Bugs-Port-Widescreen-Circus-Travel-Scene-Bottom-Band)
-- [Visible frame edges in the widescreen Gypsy Circus travel scene](Petz-World-Bugs-Port-Widescreen-Circus-Travel-Scene-Frame-Outline)
-- [A darker first column and last row outlined the old frame in the widescreen South Seas Island](Petz-World-Bugs-Port-Widescreen-South-Seas-Frame-Outline)
-- [Clipped stones and a palm seam in the widescreen South Seas Island](Petz-World-Bugs-Port-Widescreen-South-Seas-Clipped-Rocks-And-Palms)
-- [Water footprints appeared on dry sand in the wide South Seas room](Petz-World-Bugs-Port-Wide-South-Seas-Water-Steps)
-- [South Seas fell back to Classic when loading its wave](Petz-World-Bugs-Port-Widescreen-South-Seas-Wave-Resource-Fallback)
-- [The original's last row and outer columns outlined the old frame in the widescreen South Seas Island travel scene](Petz-World-Bugs-Port-Widescreen-South-Seas-Travel-Scene-Frame-Outline)
-- [A darker line in the sky marked the old right edge of the widescreen Snow Scene](Petz-World-Bugs-Port-Widescreen-Snow-Scene-Sky-Line)
-- [Seams and repeated terrain in the widescreen Snow room and intro](Petz-World-Bugs-Port-Widescreen-Snow-Artwork)
-- [A darker last row and first column outlined the old frame in the widescreen Arabia room](Petz-World-Bugs-Port-Widescreen-Arabia-Frame-Outline)
-- [A darker last row and first column outlined the old frame in the widescreen Arabia travel scene](Petz-World-Bugs-Port-Widescreen-Arabia-Travel-Scene-Frame-Outline)
-- [Blue speck beside the widescreen Family Room curtain](Petz-World-Bugs-Port-Widescreen-Family-Room-Curtain-Speck)
-- [Bright block beside the nighttime Family Room window latch](Petz-World-Bugs-Port-Widescreen-Family-Room-Night-Window-Glare)
-- [Beach ambience starts at the old frame](Petz-World-Bugs-Port-Beach-Ambience-Starts-At-Old-Frame)
-- [Restored Beach ambience kept daytime colours at night](Petz-World-Bugs-Port-Restored-Beach-Daytime-Fixtures-At-Night)
-- [Restored Wild West props kept daytime colours at night](Petz-World-Bugs-Port-Restored-Wild-West-Daytime-Props-At-Night)
-- [Plan 24 had no docking route for the Wild West trough](Petz-World-Bugs-Port-Wild-West-Trough-Drinking-Dock)
-
 | Bug | Summary |
 | --- | --- |
 | [Pet missing after Case admission and Temple travel](Petz-World-Bugs-Port-Pet-Missing-After-Case-Admission-And-Temple-Travel) | Travel sent the pet back into the Case because the admission check counted a pet still waiting at the closed door. |
@@ -234,3 +172,71 @@ For defects across all Petz 5 systems, see the [original-game bug index](Petz-Or
 | [A toy asked whether it is a cat stopped the game](Petz-World-Bugs-Port-A-Toy-Asked-Whether-It-Is-A-Cat-Stopped-The-Game) | The fight filter's IsCat question had no answer for toys. |
 | [A Sled dropped on the Coal Bag stopped the game](Petz-World-Bugs-Port-Sled-Dropped-On-The-Coal-Bag-Stopped-The-Game) | The toy dispatcher answered only +150 of the drop-test bytes. |
 | [A riding Sled jumped to the opposite screen edge on every move](Petz-World-Bugs-Port-Riding-Sled-Jumped-To-The-Opposite-Edge) | The Sled read the Shell's screen rectangle by offsets. |
+| [Circus machine background patches](Petz-World-Bugs-Port-Circus-Machine-Background-Patches) | Pump and dial frames carried old tent and floor pixels over the wider room painting. |
+| [Saved Desktop scene stopped startup](Petz-World-Bugs-Port-Saved-Desktop-Scene-Stopped-Startup) | Restoring Desktop as the last scene could stop initialization before the first frame. |
+| [A pet playing with a plush toy stops the game](Petz-World-Bugs-Port-Plush-Pet-Action-Routing) | Missing cat and dog action routes in plush behavior stopped the runtime. |
+| [Wild West weather selector rejected sandstorms](Petz-World-Bugs-Port-Wild-West-Weather-Selector) | The Wild West weather selector rejected port sandstorms even though the room supports them. |
+| [Hidden lair anchors fell inside widescreen rooms](Petz-World-Bugs-Port-Widescreen-Hidden-Lairs) | Invisible lair anchors placed beyond the Classic playfield fell inside wider rooms. |
+| [Activity regions stayed inside the original room](Petz-World-Bugs-Port-Extended-Room-Activity-Regions-Stayed-Small) | Activities using native room regions stayed confined to the original room in widescreen. |
+| [Pets walked out of view in cropped widescreen rooms](Petz-World-Bugs-Port-Widescreen-Pets-Walked-Out-Of-View) | In restored outdoor widescreen rooms, pets walked out of view and stayed offscreen. |
+| [Items fell from widescreen ledges after room travel](Petz-World-Bugs-Port-Widescreen-Ledge-Items-Fell-After-Travel) | Items placed on added or extended Petz 4 ledges fell when revisiting the room. |
+| [Visible joins in the wide Nursery](Petz-World-Bugs-Port-Wide-Nursery-Visible-Joins) | The widescreen Nursery mixed the original background with mismatched wallpaper grain and floor planks. |
+| [The widescreen Nursery kept the Classic running area](Petz-World-Bugs-Port-Wide-Nursery-Running-Zone) | The Nursery showed a wider floor, but pets stayed within the original Classic centre. |
+| [The widescreen Beach's left floor began at the umbrella's foot](Petz-World-Bugs-Port-Widescreen-Beach-Left-Floor) | The left extension of the restored Beach did not open its walkable sand past the umbrella foot. |
+| [The floor ran up the walls in the widescreen Arabia room's added sides](Petz-World-Bugs-Port-Widescreen-Arabia-Wall-Floor) | Walkable floor geometry climbed up the added side walls in the widescreen restored Arabia room. |
+| [The dishwasher's top was not a ledge in the widescreen restored Kitchen](Petz-World-Bugs-Port-Widescreen-Kitchen-Dishwasher-Top-No-Ledge) | The dishwasher top across the old left edge lacked ledge support in the widescreen restored Kitchen. |
+| [Ants disappeared when their entry target was picked up](Petz-World-Bugs-Port-Back-Yard-Ants-Disappear-During-Entry) | Picking up the food attracting entering Back Yard ants made visible ants disappear immediately. |
+| [Loading the Back Yard ant model stopped the game](Petz-World-Bugs-Port-Back-Yard-Ant-Loading-Task) | Entering the Back Yard before its ant model loaded could stop the game with an unknown save intent. |
+| [Long toy animations could stop playback](Petz-World-Bugs-Port-Imported-Toy-Animation-Queue) | Imported toys with animation sequences longer than 256 frames could stop playback. |
+| [Taking a toy from the Toy Closet stopped the game](Petz-World-Bugs-Port-Toy-Closet-Pickup-Stops-Runtime) | Taking a starter or ball-family toy from the restored Toy Closet hit an unhandled toy virtual. |
+| [Mixed lighting during widescreen room changes](Petz-World-Bugs-Port-Widescreen-Room-Transitions) | Changing time or weather could leave a dark rectangle in the middle of a sunlit widescreen room. |
+| [Texture bands around widescreen room frames](Petz-World-Bugs-Port-Widescreen-Texture-Bands) | Restored widescreen rooms could show rectangular texture boundaries around the original frame. |
+| [Darker carpet edges outlined the old frame in the widescreen Toy Closet](Petz-World-Bugs-Port-Widescreen-Toy-Closet-Frame-Outline) | A thin darker line in the carpet outlined the original frame in the widescreen Toy Closet. |
+| [A brighter last row and first lawn column outlined the old frame in the widescreen Back Yard](Petz-World-Bugs-Port-Widescreen-Back-Yard-Frame-Outline) | A thin lighter line in the lawn outlined the original frame in the widescreen Back Yard. |
+| [The widescreen Back Yard's fence dropped at the old right edge](Petz-World-Bugs-Port-Widescreen-Back-Yard-Fence-Step) | The fence right of the original rectangle stood lower than the fence at the old right edge. |
+| [The widescreen Back Yard's posts and gap lines ran in steps](Petz-World-Bugs-Port-Widescreen-Back-Yard-Stepped-Fence-Lines) | Fence posts and dark picket gap lines stepped downward in both widescreen Back Yard wings. |
+| [The far tree and the cut leaves ended in pasted shapes at the widescreen Back Yard's old right edge](Petz-World-Bugs-Port-Widescreen-Back-Yard-Right-Edge-Ends) | The far tree behind the fence ended in a sharp pasted shape just right of the original edge. |
+| [Sky showed between trees and picket tops in the widescreen Back Yard](Petz-World-Bugs-Port-Widescreen-Back-Yard-Sky-Behind-Picket-Tops) | Thin strips of sky showed between the trees and picket tops on the far left. |
+| [The first picket stepped at the widescreen Back Yard's old left edge](Petz-World-Bugs-Port-Widescreen-Back-Yard-First-Picket-Step) | The picket split by the original left edge stood four rows higher on the left side. |
+| [The big tree's crown changed tone at the widescreen Back Yard's old left edge](Petz-World-Bugs-Port-Widescreen-Back-Yard-Crown-Tone) | The lower tree crown shifted tone vertically along the original left edge. |
+| [The widescreen Back Yard's right wing repeated one picket top](Petz-World-Bugs-Port-Widescreen-Back-Yard-Repeated-Picket-Top) | All nine picket tops in the right wing repeated the same shape. |
+| [The picket tops' outline had gaps in the widescreen Back Yard's wings](Petz-World-Bugs-Port-Widescreen-Back-Yard-Picket-Top-Outlines) | The dark outline along picket tops against the sky had gaps in both wings. |
+| [A greyer last column outlined the old frame in the widescreen restored Kitchen](Petz-World-Bugs-Port-Widescreen-Kitchen-Frame-Outline) | A thin grey line ran down the floor and stove along the original right edge. |
+| [The open fridge door ended at the old left edge in the widescreen restored Kitchen](Petz-World-Bugs-Port-Widescreen-Kitchen-Fridge-Door-Cut) | The open fridge door cut off vertically along the original left edge. |
+| [The open fridge kept its daytime colours at night in the widescreen restored Kitchen](Petz-World-Bugs-Port-Widescreen-Kitchen-Fridge-Daylight-At-Night) | At night the open fridge appeared as a lighter daytime rectangle in the dark Kitchen. |
+| [The open fridge door rose above the cabinet in the widescreen restored Kitchen](Petz-World-Bugs-Port-Widescreen-Kitchen-Fridge-Top-Profile) | The open fridge door had a tall rounded cap rising above the fixed cabinet rim. |
+| [Small corner joins in the widescreen restored Kitchen fridge](Petz-World-Bugs-Port-Widescreen-Kitchen-Fridge-Corner-Joins) | The open fridge showed rough cap edges and a jagged notch along its upper rim. |
+| [Daytime patches around the nighttime Kitchen taps](Petz-World-Bugs-Port-Widescreen-Kitchen-Moving-Fixture-Lighting) | Moving tap handles, water and open windows kept daytime sprite colors in the nighttime Kitchen. |
+| [Detached pixels beside the restored Kitchen's open tap handles](Petz-World-Bugs-Port-Restored-Kitchen-Tap-Handle-Specks) | Open tap handles showed a detached gold pixel when the Kitchen window was also open. |
+| [A darker strip of the last column marked the old right edge in the widescreen Beach](Petz-World-Bugs-Port-Widescreen-Beach-Frame-Outline) | A thin darker line marked the original right edge in the sunlit far dune. |
+| [A darker first column outlined the old frame in the widescreen restored Gypsy Circus](Petz-World-Bugs-Port-Widescreen-Circus-Frame-Outline) | A thin darker line marked the original left edge down the tent and lit ground. |
+| [Seams and repeated buildings in the widescreen Circus interior](Petz-World-Bugs-Port-Widescreen-Circus-Interior-Artwork) | Tent stripes, ground and buildings showed seams and repeats around the original Circus frame. |
+| [The widescreen Gypsy Circus travel scene's sky was streaked and stepped at the old edges](Petz-World-Bugs-Port-Widescreen-Circus-Travel-Scene-Sky) | The night sky showed vertical streaks and brightness steps at the original left and right edges. |
+| [A band below the old frame in the widescreen Gypsy Circus travel scene](Petz-World-Bugs-Port-Widescreen-Circus-Travel-Scene-Bottom-Band) | A visible band ran along the bottom edge of the original Circus travel rectangle. |
+| [Visible frame edges in the widescreen Gypsy Circus travel scene](Petz-World-Bugs-Port-Widescreen-Circus-Travel-Scene-Frame-Outline) | The original 1024 by 768 rectangle edges remained visible inside the wider Gypsy Circus travel view. |
+| [A darker first column and last row outlined the old frame in the widescreen South Seas Island](Petz-World-Bugs-Port-Widescreen-South-Seas-Frame-Outline) | Thin darker lines marked the original left and bottom edges across the sea and sand. |
+| [Clipped stones and a palm seam in the widescreen South Seas Island](Petz-World-Bugs-Port-Widescreen-South-Seas-Clipped-Rocks-And-Palms) | Stones were clipped at the original side edges and palm foliage showed a straight break on the right. |
+| [Water footprints appeared on dry sand in the wide South Seas room](Petz-World-Bugs-Port-Wide-South-Seas-Water-Steps) | Pets left water splashes on dry sand in the widescreen South Seas Island room. |
+| [South Seas fell back to Classic when loading its wave](Petz-World-Bugs-Port-Widescreen-South-Seas-Wave-Resource-Fallback) | Restored Petz 4 South Seas could stay at Classic size when widescreen was enabled. |
+| [The original frame remained visible in the widescreen South Seas Island travel scene](Petz-World-Bugs-Port-Widescreen-South-Seas-Travel-Scene-Frame-Outline) | The original 1024 by 768 rectangle edges remained visible inside the wider South Seas ocean. |
+| [A darker line in the sky marked the old right edge of the widescreen Snow Scene](Petz-World-Bugs-Port-Widescreen-Snow-Scene-Sky-Line) | A short darker line appeared in the open sky along the original right edge. |
+| [Seams and repeated terrain in the widescreen Snow room and intro](Petz-World-Bugs-Port-Widescreen-Snow-Artwork) | The restored Petz 4 Snow room and travel intro showed seams and repeated terrain around the original frame. |
+| [A darker last row and first column outlined the old frame in the widescreen Arabia room](Petz-World-Bugs-Port-Widescreen-Arabia-Frame-Outline) | Thin dark lines marked the original bottom and left edges in the restored Arabia floor. |
+| [A darker last row and first column outlined the old frame in the widescreen Arabia travel scene](Petz-World-Bugs-Port-Widescreen-Arabia-Travel-Scene-Frame-Outline) | Thin dark lines marked the original bottom and left edges in the Arabia travel scene. |
+| [Blue speck beside the widescreen Family Room curtain](Petz-World-Bugs-Port-Widescreen-Family-Room-Curtain-Speck) | An isolated blue speck appeared on the wall beside the lower right corner of the curtain. |
+| [Bright block beside the nighttime Family Room window latch](Petz-World-Bugs-Port-Widescreen-Family-Room-Night-Window-Glare) | The closed Family Room window showed a bright blue block beside its latch at night. |
+| [Beach ambience starts at the old frame](Petz-World-Bugs-Port-Beach-Ambience-Starts-At-Old-Frame) | Beach clouds and planes spawned at the original picture edge inside the expanded widescreen sky. |
+| [Restored Beach ambience kept daytime colours at night](Petz-World-Bugs-Port-Restored-Beach-Daytime-Fixtures-At-Night) | Moving clouds, planes and waves kept daytime colours against the nighttime restored Beach backdrop. |
+| [Restored Wild West props kept daytime colours at night](Petz-World-Bugs-Port-Restored-Wild-West-Daytime-Props-At-Night) | The Wild West pump, trough, saloon doors and wanted poster kept daytime palettes at night. |
+| [Plan 24 had no docking route for the Wild West trough](Petz-World-Bugs-Port-Wild-West-Trough-Drinking-Dock) | Plan 24 lacked the mouth offset calculation for pets approaching the Wild West trough. |
+| [Case buttons overlap the skin frame](Petz-World-Bugs-Port-Case-Buttons-Overlap-Custom-Skin-Frame) | The upright Carrying Case placed a 108-pixel toolbar over a narrower custom skin opening. |
+| [Pet paging arrows stay blue on a custom Case background](Petz-World-Bugs-Port-Case-Paging-Arrow-Colors) | Changing only the Case background left the pet paging arrows light blue. |
+| [Custom Case colors obscure pet icons](Petz-World-Bugs-Port-Custom-Case-Colors-Obscure-Pet-Icons) | Choosing black text turned the pet icons beside names into black silhouettes. |
+| [Repeated rain and snow in the Petz 4 Family Room window](Petz-World-Bugs-Port-Family-Window-Weather) | The Petz 5 weather strip spacing did not match the Petz 4 Family Room window rail. |
+| [A weather change could leave the room dark on return](Petz-World-Bugs-Port-Interrupted-Weather-Fade) | Interrupting a Weather Effects fade could leave the room backdrop dark on return. |
+| [Unlit Menorah candles flickered](Petz-World-Bugs-Port-Menorah-Flicker) | Hiding the two brightest Menorah flame colors left stray yellow flickering dots. |
+| [Turning on a Petz 4 Kitchen tap drew a second handle](Petz-World-Bugs-Port-Restored-Kitchen-Tap-Placement) | The open Petz 4 Kitchen tap drew alongside the closed handle already painted on the backdrop. |
+| [Pets could appear between parts of the Wild West pump](Petz-World-Bugs-Port-Restored-Wild-West-Pump-Draw-Order) | Walking pets could sort between the upper and lower parts of the Wild West pump. |
+| [Wall decorations moved when changing room sizes](Petz-World-Bugs-Port-Wall-Items-On-Room-Switch) | Mounted wall items shifted onto curtains or wrong walls when switching between widescreen and Classic rooms. |
+| [Leaving the widescreen Circus could stop the game](Petz-World-Bugs-Port-Widescreen-Circus-Fixture-Travel) | Leaving the widescreen Circus could stop the game while tearing down room fixtures. |
+| [The Yarn Ball string was compressed or missing](Petz-World-Bugs-Port-Yarn-String) | The Yarn Ball strand used byte offsets for horizontal motion on a 3-byte-per-pixel surface. |

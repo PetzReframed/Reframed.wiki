@@ -1026,5 +1026,6 @@ native diagnostics, observation errors, recovery and unchanged input/storage.
 
 ## Bugs
 
+- [Missing adult cat sounds](Petz-Engine-Bugs-Original-Missing-Cat-Sounds) (original game): Five breeds name missing or unreachable recordings. The port corrects the names, uses matching calls or looks up the named breed.
 - [Two dog breeds' sound lists name sounds that cannot be found](Petz-Engine-Bugs-Original-Sound-List-Rows-Name-Sounds-That-Cannot-Be-Found) (original game): Seven rows of the Dachshund's and the Jack Russell's sound lists play nothing in the original; Reframed corrects their names.
 - [A sound name with a slash stopped the game](Petz-Engine-Bugs-Port-A-Sound-Name-With-A-Slash-Stopped-The-Game) (port): The resource lookup threw for a name that no module can hold.

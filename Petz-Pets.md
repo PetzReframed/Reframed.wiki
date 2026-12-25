@@ -30,14 +30,13 @@ These pages describe how pets choose what to do, respond to the player and each 
 
 ## Bugs
 
-- [Stock cat coats use inconsistent texture and inheritance definitions](Petz-Pets-Bugs-Original-Stock-Cat-Coat-Definitions)
-
 For defects across all Petz 5 systems, see the [original-game bug index](Petz-Original-Game#bugs-of-the-original-game).
 
 ### Original
 
 | Bug | Summary |
 | --- | --- |
+| [Stock cat coats use inconsistent texture and inheritance definitions](Petz-Pets-Bugs-Original-Stock-Cat-Coat-Definitions) | Some original cat breeds have coat definitions that disagree with their visible markings or inheritance roles. |
 | [Releasing a pet shifts its body before choosing the landing](Petz-Pets-Bugs-Original-Release-Shifts-The-Body-Before-The-Landing) | State9's release branch skips the scruff alignment, so a released pet can take a longer landing. |
 | [Grounded releases can select an airborne landing sequence](Petz-Pets-Bugs-Original-Grounded-Release-Selects-An-Airborne-Landing) | State10 measures nearness to the ground from the screen bottom, not from the floor. |
 | [Manually edited odd eyes lose their pair during inheritance](Petz-Pets-Bugs-Original-Odd-Eyes-Lose-Their-Pair-In-Inheritance) | Inheritance copies one iris colour to both eyes, so edited odd eyes are not inherited as a pair. |
@@ -111,3 +110,8 @@ For defects across all Petz 5 systems, see the [original-game bug index](Petz-Or
 | [A failed dance frame load raised an error instead of failing quietly](Petz-Pets-Bugs-Port-Failed-Dance-Frame-Load-Raised-An-Error) | The half-built frame node's library went to the XMemory destructor. |
 | [Deleting a newborn its mother carried stopped the game](Petz-Pets-Bugs-Port-Deleting-A-Carried-Newborn-Stopped-The-Game) | A pet in its destructor was sent to its breed module. The port now calls the shared routines from the original executable. |
 | [A family file with an empty child slot stopped the start](Petz-Pets-Bugs-Port-A-Family-File-With-An-Empty-Child-Slot-Stopped-The-Start) | A litter restored in part left fewer saved children than its count, and the reader took the tail for a child. |
+| [Pet icons crossed the button edge](Petz-Pets-Bugs-Port-Adoption-Button-Icons) | Adoption Center pet icons carried a built-in inset that pushed them past the button edge. |
+| [Imported bunnies and pigs could fail to come out of the Case](Petz-Pets-Bugs-Port-Imported-Breed-Path) | Imported bunnies and pigs could appear in the Case and then report a missing breed file on selection. |
+| [An interaction between pets could stop the game](Petz-Pets-Bugs-Port-Peer-Action-Reset) | State 1 stopped at animation event 18 during a peer interaction. |
+| [Phone certificates and the heart announcement could be cut off](Petz-Pets-Bugs-Port-Phone-Certificates) | The enlarged Adoption Pledge and heart announcement could clip inside the phone scrolling panel. |
+| [Approaching the Tug Toy stopped the game](Petz-Pets-Bugs-Port-Tug-Toy-Mouth-Distance) | Measuring mouth distance to the Tug Toy hit an unrouted native path. |

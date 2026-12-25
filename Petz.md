@@ -2,7 +2,7 @@
 
 [Documentation](Home)
 
-Browse the Petz Reframed engine, gameplay, file formats and browser interface below. The [documentation index](Home) also covers systems shared with Oddballz.
+Browse the Petz Reframed engine, gameplay, file formats and browser interface below. The [documentation index](Home) also covers systems shared with Oddballz and Babyz.
 
 | Folder | Contents |
 | --- | --- |

@@ -469,3 +469,4 @@ is read from the plans and filters, not observed.
 - [A thrown Mouse stopped the game](Petz-World-Bugs-Port-A-Thrown-Mouse-Stopped-The-Game) (port): A falling Mouse's physics slot had no route.
 - [A pet taking a Mouse from the hand stopped the game](Petz-World-Bugs-Port-A-Pet-Taking-A-Mouse-From-The-Hand-Stopped-The-Game) (port): Scene membership did not run the Mouse's Removed and Added bodies.
 - [A Mouse asked whether it is a cat stopped the game](Petz-World-Bugs-Port-A-Mouse-Asked-Whether-It-Is-A-Cat-Stopped-The-Game) (port): The goal filters had no IsCat or IsDog answer for a MouseSprite.
+- [Drawing a caught Mouse stopped the game](Petz-Pets-Bugs-Port-Drawing-A-Caught-Mouse-Stopped-The-Game) (port): The +70 drawing router lacked the Mouse table.

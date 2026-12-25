@@ -55,8 +55,8 @@ register their tables as kind `bowl` in `native-family-room-toy-construction.js`
   or moves faster than 10. Other events use the shared Alpo foley.
 - **Drawing:** modes 0 and 1 are Alpo drawing. Mode 2 overlays `FrontA` once the
   current frame has reached `RestingA`, using `MoveFrameRect` (`435b30`).
-- **Placement:** no default Suitcase offers a bowl and no starter room places
-  one, so production loads the modules but does not yet put a bowl in the room.
+- **Placement:** bowls are spawned from the Carrying Case and placed by rooms or
+  custom playscenes through the toy factory.
 
 ## Sprite_TBox in the port
 
@@ -815,7 +815,7 @@ box is handled by `native-sprite-treat-box.js`.
   "in a container" for the goal filters (`GetRooted` `+260`), so it can be a
   target but is never picked up; the six seed packs set adjective 12 = 1, so
   the eat goals never choose them. So `Eat` (`4a2540`) is never called (see
-  [the quirk](Petz-Original-Game-Quirks#no-pet-ever-eats-a-plant)).
+  [the quirk](Petz-Original-Game-Quirks-World-And-Interface#no-pet-ever-eats-a-plant)).
 
 ### Carrot Seeds and Snow decorations
 
@@ -968,7 +968,7 @@ and every later sprite use it, as the port does
   `+3c` `4a8180`, `+28` `420c10`). With the mouse still, a butterfly can land on
   the cursor and rest there; moving the mouse lifts it off.
 - **The Back Yard** loads butterflies itself (see
-  [the quirk](Petz-Original-Game-Quirks#the-back-yards-flower-check-brings-butterflies)).
+  [the quirk](Petz-Original-Game-Quirks-World-And-Interface#the-back-yards-flower-check-brings-butterflies)).
 
 **Evidence and tests:** `tests/petz/test_native_garden_toys.py` pins every module
 and EXE body above by digest and the decisive constants;
@@ -988,7 +988,7 @@ see [testing](Petz-Testing-Rooms-Back-Yard-And-Asian-Temple#scene-behaviours-in-
   gave goal 24 at 99, and he played startled action `0xb6`.
 
 **No pet eats a plant:** neither a rooted seed nor a flower can ever be chosen
-as food (see [the quirk](Petz-Original-Game-Quirks#no-pet-ever-eats-a-plant)).
+as food (see [the quirk](Petz-Original-Game-Quirks-World-And-Interface#no-pet-ever-eats-a-plant)).
 
 **Not yet observed live:** a flower grown from a Case row, and a mouse
 watered (the Node fixture builds no Mouse).
@@ -1196,7 +1196,6 @@ Boundaries:
 
 - [Long toy animations could stop playback](Petz-World-Bugs-Port-Imported-Toy-Animation-Queue) (port). A long sequence or a chain of short ones could overfill the playback queue.
 - [A pet playing with a plush toy stops the game](Petz-World-Bugs-Port-Plush-Pet-Action-Routing) (port): The plush plan lacked pet action and trait routes.
-
 - [Olives, popcorn and cotton candy can be taken only at the top of the box](Petz-World-Bugs-Original-Treats-Taken-Only-At-The-Top-Of-The-Box) (original game): A press on the visible olives, popcorn or cotton candy lifts the box instead of taking a treat.
 - [The Music Box ignores the second press of a double-click](Petz-World-Bugs-Original-Music-Box-Ignores-A-Double-Click) (original game): The second press of a double-click does not operate the Music Box's button.
 - [Dogs do not dance to the Music Box](Petz-World-Bugs-Original-Dogs-Do-Not-Dance-To-The-Music-Box) (original game): A dog's Music Box dance frames are in the Petz 3 format and fail to load.

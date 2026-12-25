@@ -2,7 +2,7 @@
 
 Set an awake baby on the [White or Blue Pillow](Babyz-Toys#the-white-and-blue-pillow) away from the room edges. The baby can reach out and ask to be picked up. A lift answers the request. If the baby gives up asking, it can settle back on the pillow. A baby already looking for a toy can spot it and leave the pillow to play.
 
-[Entry playback](https://github.com/PetzReframed/Reframed/blob/main/web/babyz/entry-playback.mjs) used to limit [requests](Babyz-Autonomous-Play#asking-for-the-player-or-looking-for-a-toy) to babies on the floor. The regular care search now lets a request interrupt an awake sit.
+[Entry playback](https://github.com/PetzReframed/Reframed/blob/main/web/babyz/entry-playback.mjs) used to limit [requests](Babyz-Locomotion#asking-for-the-player-or-looking-for-a-toy) to babies on the floor. The regular care search now lets a request interrupt an awake sit.
 
 ## How the original chooses a request
 

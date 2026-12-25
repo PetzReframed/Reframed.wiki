@@ -1,5 +1,7 @@
 # File Manager rejected every toy and clothing download
 
+[Documentation](Home) | [Interface](Interface) | [Bugs](Interface#bugs)
+
 [File Manager](Interface-Local-Files)
 
 The Toyz and Clothes folders listed installed items and allowed palette changes.

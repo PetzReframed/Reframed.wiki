@@ -156,3 +156,5 @@ Startup reads up to four independent WAV files at once within each shelf toy’s
 ## Bugs
 
 - [A failed sound start writes past the sound cache](Oddballz-Bugs-Original-Failed-Sound-Start-Writes-Past-The-Cache) (original game): A failed sample start writes the retirement flag past the cache.
+- [Egg voices could not play without Shelf recordings](Oddballz-Bugs-Port-Compact-Egg-Only-Whistles) (port)
+- [The compact Incubator gave no refusal sound](Oddballz-Bugs-Port-Compact-Incubator-Refusal-Sound) (port)

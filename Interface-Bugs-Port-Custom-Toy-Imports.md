@@ -1,5 +1,7 @@
 # Custom Petz 4 toys failed to load
 
+[Documentation](Home) | [Interface](Interface) | [Bugs](Interface#bugs)
+
 [File Manager](Interface-Local-Files) could reject a valid toy before it appeared
 in the Case. Three checks assumed every download looked like a single stock
 item with its original animation timing.

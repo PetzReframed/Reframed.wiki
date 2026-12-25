@@ -553,3 +553,4 @@ other module filmstrips.
 - [Earning the Happy Pet Certificate stopped the game](Petz-Pets-Bugs-Port-Earning-The-Certificate-Stopped-The-Game) (port): Before the dialog was ported, earning the certificate stopped the game.
 - [A press over the game was dropped during a save](Petz-Interface-Bugs-Port-A-Press-During-A-Save-Was-Dropped) (port): A press over the game during a durable write was dropped.
 - [A press on the name tag of a pet that was out stopped the game](Petz-World-Bugs-Port-Case-Name-Tag-Press-Stopped-The-Game) (port): The Case input called two world services that were never written.
+- [A biorhythm event in the Adoption Center stopped the game](Petz-Pets-Bugs-Port-Biorhythm-Event-In-The-Adoption-Center-Stopped-The-Game) (port): The biorhythm router lacked +790.

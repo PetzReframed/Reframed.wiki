@@ -1,5 +1,7 @@
 # Drawing toys and clothing with palette swaps
 
+[Documentation](Home) | [Interface](Interface) | [Bugs](Interface#bugs)
+
 Choosing a palette for any item could stop the game when taking a Tug Toy
 or a garment such as Antlers out of the closet. Even an unmodified toy
 could trigger the failure.

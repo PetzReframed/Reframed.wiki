@@ -4,7 +4,7 @@
 
 The Case camera with its Petz Photo dialog and postcards, each with what the player sees and
 how the original routines are ported, and how pet pictures (portraits, the mother-and-newborn picture) are rendered
-and stored. The Picture Gallery, which both games share, has [a page of its own](Interface-Picture-Gallery).
+and stored. The Picture Gallery, which the games share, has [a page of its own](Interface-Picture-Gallery).
 The pictures the rehoming bot posts of a waiting pet, posed as its portrait, are drawn outside the game by
 [the pet picture renderer](Petz-Interface-Pet-Picture-Renderer).
 
@@ -37,8 +37,9 @@ dialog has Toyz and Gallery from the same code; Petz 5's
 `createBrowserPhotoFormatExtension` calls it with the same places and its
 camera key, and the Gallery button passes itself to the opener, which
 Petz 5 ignores. The Picture Gallery window, its data, the photo store
-and the photo writer are the same modules in both games, each game with its own
-database: [what Oddballz shares](Oddballz-Camera-And-Pop-Box#what-the-camera-and-the-gallery-share-with-petz-5).
+and the photo writer are shared modules across the games, each game with its own
+database: [what Oddballz shares](Oddballz-Camera-And-Pop-Box#what-the-camera-and-the-gallery-share-with-petz-5)
+and [Babyz photos and the Baby Book](Babyz-Photos-And-Baby-Book).
 Nothing a Petz 5 player sees changed.
 
 A JPEG XL photo is the file `petz<n>.jxl`, a plain lossless JPEG XL picture that any JPEG XL

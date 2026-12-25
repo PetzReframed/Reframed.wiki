@@ -943,12 +943,6 @@ began to move during the action, the plan went on, the goal ended and the game r
 tracked check. `tests/petz/check_browser_native_pigs_bunnies.py` passes on both runtimes, but its free play does
 not always include a pig nosing the box.
 
-## Bugs
-
-- [A Paint Brush dropped on an empty cabinet cell stopped the game](Petz-World-Bugs-Port-Paint-Brush-On-An-Empty-Cabinet-Cell-Stopped-The-Game) (port): The toy update dispatcher lacked the Hosts' +68.
-- [A Paint Brush put into a Wicker Basket stopped the game](Petz-World-Bugs-Port-Paint-Brush-Into-A-Wicker-Basket-Stopped-The-Game) (port): The Basket's inherited +68 had no dispatch.
-- [A painted cat picking up the Paint Brush stopped the game](Petz-World-Bugs-Port-Painted-Cat-Picking-Up-The-Paint-Brush-Stopped-The-Game) (port): The toy update dispatcher lacked +68 and +18c for breed tables.
-
 ## Feeding at a bowl on the production page
 
-A failed approach could leave the pet aligned to a walking pose. The original-resource runs record the approach, dock action, chin check, re-approach and subsequent bites. In the measured food-bowl path each bite took three of the initial 100 units. The water bowl kept its contents across sips. A separate Hearts Mug run entered State 37 six times in 1,000 updates and emptied the mug on the first sip. [Original observations and addresses](https://github.com/PetzReframed/Reframed/blob/db7251a7ccc4f9acec5b5dd025ba5185dff0386b/docs/project/completion-plan.md#planned-bug-fixes)
+A failed approach could leave the pet aligned to a walking pose. The original-resource runs record the approach, dock action, chin check, re-approach and subsequent bites. In the measured food-bowl path each bite took three of the initial 100 units. The water bowl kept its contents across sips. A separate Hearts Mug run entered State 37 six times in 1,000 updates and emptied the mug on the first sip. See [Plan 24 bowl sorting](Petz-Pets-Bugs-Original-Plan-24-Sorts-The-Pet-Behind-The-Bowl) and [Toy classes in the port](Petz-World-Toys-In-The-Port).

@@ -1,6 +1,6 @@
 # Discord could hide later dates in an announcement
 
-[Changelog on Discord](Setup-Ci#changelog-on-discord)
+[Documentation](Home) | [Set-up and deployment](Setup) | [Game builds and Mods validation](Setup-Ci#changelog-on-discord)
 
 The [publisher](https://github.com/PetzReframed/Reframed/blob/main/tools/shared/publish_changelog_discord.py)
 could send several dates together with the same game link on each title.
