@@ -208,6 +208,7 @@ and [offline modules](https://github.com/PetzReframed/Reframed/blob/main/tests/p
 
 ## Bugs
 
+- [Bred and hexed pets failed to load or draw in Petz Player](Petz-Interface-Bugs-Port-Player-Bred-And-Hexed-Pets)
 - [A blank custom link blocked both exports without an error](Petz-Interface-Bugs-Port-Player-Custom-Link)
 - [Thick outlines formed spikes on Petz Player labels](Petz-Interface-Bugs-Port-Player-Label-Outline)
 - [Toyz drifted across the pen after a throw](Petz-Interface-Bugs-Port-Player-Toy-Motion)
