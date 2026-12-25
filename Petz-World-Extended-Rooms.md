@@ -526,3 +526,4 @@ the larger backdrop loads.
 - [Blue speck beside the widescreen Family Room curtain](Petz-World-Bugs-Port-Widescreen-Family-Room-Curtain-Speck)
 - [Bright block beside the nighttime Family Room window latch](Petz-World-Bugs-Port-Widescreen-Family-Room-Night-Window-Glare)
 - [Mixed lighting and a Classic-size flash during widescreen room changes](Petz-World-Bugs-Port-Widescreen-Room-Transitions)
+- [Widescreen rooms stayed in Classic size after a server update](Petz-World-Bugs-Port-Widescreen-Rooms-After-Server-Update)
