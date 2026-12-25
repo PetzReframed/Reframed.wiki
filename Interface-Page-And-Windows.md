@@ -336,10 +336,12 @@ mark, and **Babyz Reframed** has the rattle from `Babyz.exe`.
 - Each playable game's tile is a plain link and works with JavaScript off.
   Tab moves the blue focus outline through the games, downloads and tools.
   Enter opens the selected link.
-- Babyz Reframed defaults to a grey **Coming soon** card marked `aria-disabled="true"`.
-  With a [stock house](Babyz-Assets#offer-the-house-in-the-game-chooser) mounted
-  through `BABYZ_HOUSE_DIR`, the server gives it a **Play in browser** link to `/babyz/`.
-  The preview has no desktop downloads.
+- Babyz Reframed shows a **Play in browser** link to `/babyz/` when the server has the
+  [stock house](Babyz-Assets#offer-the-house-in-the-game-chooser) (packaged in the
+  production image and enabled by default with `BABYZ_ENABLED=true`, or built locally in
+  `build/resources/babyz/house` or mounted through `BABYZ_HOUSE_DIR`). Setting
+  `BABYZ_ENABLED=false` without a mounted house keeps the grey **Coming soon** card
+  marked `aria-disabled="true"`. Babyz has no desktop downloads.
 - The [layout](https://github.com/PetzReframed/Reframed/blob/main/web/games/chooser.css) shows three games in a row on wide
   screens and stacks them at 640 pixels or less.
 - The page loads nothing from outside the site and has no inline script or
@@ -356,7 +358,8 @@ Petz Reframed links to the chooser in one place: the **Games** button of its
 [Welcome page](Petz-Interface-Intro-Pages), which exists only with the setting on. The
 Oddballz Reframed tile opens the
 [Oddballz page](Oddballz-Page-And-Storage#the-chooser-and-the-oddballz-page), whose own
-"Games" link leads back here.
+"Games" link leads back here. The Babyz Reframed tile opens `/babyz/`, where **Babyz on the Web**
+on the button bar offers **Choose another game** back to `/games/`.
 
 ## The stage
 
