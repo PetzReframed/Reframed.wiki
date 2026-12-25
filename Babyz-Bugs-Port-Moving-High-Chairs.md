@@ -1,0 +1,9 @@
+# The high chairs were fixed to the Kitchen
+
+[Documentation](Home) | [Babyz](Babyz) | [Bugs](Babyz#bugs)
+
+The [Kitchen](Babyz-Kitchen#high-chairs) drew the first high chair into the room picture and gave neither chair a grab area. A baby could sit at a tray but the player could only move the baby and toys separately.
+
+The [prepared room](https://github.com/PetzReframed/Reframed/blob/main/tools/babyz/kitchen_browser.py) gives each chair its original resting, pickup and drop frames. Drag the top 40 pixels of either chair. The [controller](https://github.com/PetzReframed/Reframed/blob/main/web/babyz/kitchen-fridge.mjs) moves both drawings of the tray, including an ongoing tap, and updates the [baby's seat](https://github.com/PetzReframed/Reframed/blob/main/web/babyz/entry-playback.mjs) and all three tray places. The [room sort](https://github.com/PetzReframed/Reframed/blob/main/web/babyz/draw-order.mjs) keeps the seated baby and tray items with the chair. A cancelled drag returns them together and resumes any interrupted fall.
+
+The [installation comparison](https://github.com/PetzReframed/Reframed/blob/main/tests/babyz/test_installed_feeding.py) checks the original grab rule, movement, filmstrips and sounds. The [chair controls](https://github.com/PetzReframed/Reframed/blob/main/tests/babyz/kitchen-spoon.test.mjs) and [seating tests](https://github.com/PetzReframed/Reframed/blob/main/tests/babyz/kitchen-feeding.test.mjs) cover both orientations, a baby still landing and a Spoon in hand. The [drawing tests](https://github.com/PetzReframed/Reframed/blob/main/tests/babyz/draw-order.test.mjs) follow a loaded chair past a ball. The [camera tests](https://github.com/PetzReframed/Reframed/blob/main/tests/babyz/babyz-camera.test.mjs) check the tray over the baby's belly with and without the room background.

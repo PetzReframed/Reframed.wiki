@@ -72,6 +72,7 @@ mount because the server serves only the current house.
 
 - [An incomplete Babyz card could replace the wrong part of the chooser](Babyz-Bugs-Port-Chooser-Card-Markers)
 - [A house replacement could break the running game](Babyz-Bugs-Port-House-Replacement)
+- [Back Up could fail in a tab left open across updates](Babyz-Bugs-Port-Long-Running-Backup)
 
 ## Check the rebuilt house
 

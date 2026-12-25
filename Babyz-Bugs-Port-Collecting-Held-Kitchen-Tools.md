@@ -1,0 +1,9 @@
+# A baby gathering toys skipped a held Spoon or Milk Bottle
+
+A baby could [collect a ball from the player's hand](Babyz-Bugs-Port-Collecting-A-Toy-From-The-Hand) but could only collect a Spoon or Milk Bottle from the floor. The Kitchen draws these tools separately. The search included only loose copies, and the Kitchen refused to pass a held copy to a baby.
+
+In the original, a toy in the cursor's grip stays in the room (`0x640643–0x640745`). The [gathering goal](Babyz-Autonomous-Play#gathering-toys) looks for toys up to size 99 more than 100 pixels from the pile (`0x58eb1d–0x58ec75`). The [two tools](Babyz-Feeding#reaching-for-the-tray) both have size 55 to 65.
+
+[Entry playback](https://github.com/PetzReframed/Reframed/blob/main/web/babyz/entry-playback.mjs) remembers the grip it found. The [Spoon](https://github.com/PetzReframed/Reframed/blob/main/web/babyz/spoon.mjs) reserves that grip during a bite and the [Milk Bottle](https://github.com/PetzReframed/Reframed/blob/main/web/babyz/milk-bottle.mjs) reserves it while a baby drinks. If the player grabs the tool again, the old reach cannot take it. A successful [handoff](https://github.com/PetzReframed/Reframed/blob/main/web/babyz/kitchen-fridge.mjs) releases pointer capture without dropping the tool. Lifting the finger or mouse button then leaves the tool with the baby.
+
+The [generated baby cases](https://github.com/PetzReframed/Reframed/blob/main/tests/babyz/idle-goal.test.mjs) cover the trip to the pile, another grab and feeding during the reach. The [Kitchen controls](https://github.com/PetzReframed/Reframed/blob/main/tests/babyz/kitchen-spoon.test.mjs) exercise both tools through feeding, transfer and release. The [installation comparison](https://github.com/PetzReframed/Reframed/blob/main/tests/babyz/test_installed_goal_manager.py) checks the original search and pickup instructions. The timing of a second baby's reach during feeding has not been compared with the running original.
