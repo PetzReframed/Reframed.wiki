@@ -215,7 +215,11 @@ Saved-child restoration (`4d1590..4d1a42`, 1,202 bytes) is connected through
 `native-pet-child-restoration.js` and the shared lifecycle default. Its 84-byte
 automatic frame retains roster GUID searches, duplicate-index tracking, loaded
 PetInfo replacement, dependent IDs, the age12 cutoff, scene placement, save and
-notification behavior. Six exception states preserve the original cleanup
+notification behavior. When a child reaches age 12, restoration also retires the
+temporary child sprite with Pet `+6c(1)` alongside the parent, and `4d1270`
+requests the Nursery only when dependent young remain with the parent (a
+[fix](Petz-Pets-Bugs-Original-Grown-Litter-Called-In-Another-Room-Goes-To-An-Empty-Nursery)
+of the original). Six exception states preserve the original cleanup
 receiver, including its reuse after a preceding dependent child. Seven component
 tests and two complete source/unwind checks cover these ownership paths. A
 complete original mother/child restoration session remains unverified.
@@ -753,6 +757,7 @@ See [the Music Box in the port](Petz-World-Toys-In-The-Port#the-music-box-in-the
 
 - [Manually edited odd eyes lose their pair during inheritance](Petz-Pets-Bugs-Original-Odd-Eyes-Lose-Their-Pair-In-Inheritance) (original game): Inheritance copies one iris colour to both eyes, so edited odd eyes are not inherited as a pair.
 - [A litter that becomes due in the room goes to an empty Nursery](Petz-Pets-Bugs-Original-Litter-Due-In-A-Room-Goes-To-An-Empty-Nursery) (original game): A litter that falls due while the mother is out leads to an empty Nursery.
+- [A grown litter called in another room goes to an empty Nursery](Petz-Pets-Bugs-Original-Grown-Litter-Called-In-Another-Room-Goes-To-An-Empty-Nursery) (original game): Calling a parent out in another room when its young have grown up still switches to an empty Nursery.
 - [Automatic nesting and put-to-bed searches use an empty candidate list](Petz-Pets-Bugs-Original-Nesting-And-Put-To-Bed-Search-An-Empty-List) (original game): The nesting and put-to-bed filters pass an empty candidate list, so automatic searches fail.
 - [Child creation discards an allocated ancestry copy](Petz-Pets-Bugs-Original-Child-Creation-Leaks-An-Ancestry-Copy) (original game): Every new child leaks a discarded 52-byte ancestry copy.
 - [Pregnant PetzInfo teardown leaks unborn appearance owners](Petz-Pets-Bugs-Original-Pregnant-Pet-Teardown-Leaks-Unborn-Appearances) (original game): Destroying a pregnant pet's record leaks the unborn offspring appearances.
