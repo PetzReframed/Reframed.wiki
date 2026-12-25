@@ -1,1 +1,1 @@
-Generated from [Reframed/docs](https://github.com/PetzReframed/Reframed/tree/main/docs) at commit `8fbf0e7`. Edit the pages there; edits made in this wiki are replaced at the next publication.
+Generated from [Reframed/docs](https://github.com/PetzReframed/Reframed/tree/main/docs) at commit `9d2b8b7`. Edit the pages there; edits made in this wiki are replaced at the next publication.
