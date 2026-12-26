@@ -14,6 +14,7 @@ These pages describe the controls players use to manage pets, take pictures and 
 | [Mods catalog and resource packs](Petz-Interface-Mods) | The Mods window, the browser installer, skin, music and room packs, and the catalog. |
 | [Options windows](Petz-Interface-Options-Windows) | General Options, Screen Saver Options, Behavior Options, Mutation Options, Keybind Options, the keyboard and Options > Cleanup. |
 | [The pet editor (Tools > Basic Petz Editor)](Petz-Interface-Pet-Editor) | The editor that opens one of the player's pets or a template pet over the whole window while the game is saved and paused: the chooser, the swap and the way back, where the pet's bytes come from, and the editor's tools and limits. |
+| [Petz Image Maker](Petz-Interface-Petz-Image) | Create animated GIFs, PNGs or JPEG XL pictures of one or more saved pets locally in the browser, including on your own background image. |
 | [Petz Photo, postcards and pictures](Petz-Interface-Petz-Photo) | The Case camera and the Petz Photo dialog, postcards, and how pet pictures are rendered and stored. |
 | [Petz Player for websites](Petz-Interface-Petz-Player) | Create an interactive HTML player locally and share it without the pet file. |
 | [The pet picture renderer](Petz-Interface-Pet-Picture-Renderer) | The still and animations the rehoming bot posts of a waiting pet, drawn by the editor's preview outside the game: the pose, the choice of animations, the limits, the folder the bot reads, the service and what the pictures leave out. |
